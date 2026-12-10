@@ -1,0 +1,17 @@
+# Figure 9, PDF page 28, read from the embedded raster by read_fig9.py. Approximate: about 0.002 on the score scale. Names typed from the rendered page.
+order,group,name,score,diameter_px,centre_x_px,centre_y_px,rows_used,largest_fit_gap_px,cut_by
+1,top five,Processing and Analyzing Records,0.6230,126.0318,730.0000,152.8717,109,1.9778,top frame
+2,top five,Maintaining and Managing Records,0.5254,209.1754,872.0000,302.3711,208,8.4575,
+3,top five,Reviewing and Editing Information,0.5052,88.6551,1013.5000,333.2580,90,2.7371,
+4,top five,Maintaining Records and Inventory,0.4230,83.5673,1152.0000,459.1394,84,2.0410,
+5,top five,Ensuring Regulatory Compliance,0.3223,117.6539,1294.0000,613.3965,117,1.6848,
+6,middle five,Managing Safety Operations,0.1564,166.7368,1716.5000,867.4527,168,2.1803,
+7,middle five,"Operating, Calibrating, and Inspect...",0.1560,84.7864,1858.0000,868.0247,85,1.9916,
+8,middle five,Negotiating and Coordinating Contra...,0.1310,99.6876,2000.0000,906.2090,100,2.3433,
+9,middle five,Administering Regulatory Compliance,0.1178,122.7433,2142.0000,926.5710,125,1.8091,
+10,middle five,Delivering Public Presentations,0.1082,95.7686,2280.5000,941.2387,97,2.5300,
+11,bottom five,Performing Physical Labor,0.0064,128.3589,2706.0000,1097.0203,73,2.3855,x axis
+12,bottom five,Engaging in Continuous Learning,0.0024,79.0071,2845.0000,1103.2675,42,2.9624,x axis
+13,bottom five,Mediating and Consulting Clients,0.0016,147.2016,2987.0000,1104.4981,73,5.0990,x axis
+14,bottom five,Coordinating Project Initiatives,0.0021,87.8965,3128.5000,1103.7321,45,4.4474,x axis
+15,bottom five,Performing Precision Finishing Task...,0.0016,77.7006,3270.5000,1104.4092,38,10.4016,x axis

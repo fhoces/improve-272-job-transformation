@@ -1,0 +1,7 @@
+Public inputs (not in this repository; hashes of the copies used in SHA256.txt).
+
+nat4d_2002_dl.csv: BLS Occupational Employment Statistics, May 2002, national by 4-digit NAICS industry, https://www.bls.gov/oes/tables.htm (May 2002 archive).
+BEA-BLS-industry-level-production-account-1987-2020.xlsx: BEA/BLS Integrated Industry-level Production Account, in https://www.bea.gov/sites/default/files/2023-09/BEA-BLS-industry-level-production-account-archive-data-2022.zip (linked from https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems).
+BEA-BLS-industry-level-production-account-1987-1998.xlsx and -1998-2016.xlsx: the June 2018 release of the same account (vintage check only), bea.gov, same page.
+automation_gpt4_human_labels.tsv: task labels from the public package of Eloundou, Manning, Mishkin and Rock, https://github.com/openai/GPTs-are-GPTs.
+The paper's PDF (for the figure readers): the authors' version of March 18, 2026, from the first author's site.

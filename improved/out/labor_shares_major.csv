@@ -1,0 +1,23 @@
+group,title,LS,Comp_oj,VA_oj,sectors
+11-0000,Management Occupations,0.512467,816671.602778,1593608.797643,19
+13-0000,Business and Financial Operations Occupations,0.552708,360926.579321,653014.926224,19
+15-0000,Computer and Mathematical Science Occupations,0.596771,264963.029015,443994.622551,19
+17-0000,Architecture and Engineering Occupations,0.590674,203521.707441,344558.576020,19
+19-0000,"Life, Physical, and Social Science Occupations",0.622055,63534.781591,102136.938167,19
+21-0000,Community and Social Services Occupations,0.847528,43072.832267,50821.716627,13
+23-0000,Legal Occupations,0.713826,101381.089144,142024.994443,17
+25-0000,"Education, Training, and Library Occupations",0.820769,97597.432315,118909.703900,17
+27-0000,"Arts, Design, Entertainment, Sports, and Media Occupations",0.539405,94849.443963,175841.021678,19
+29-0000,Healthcare Practitioner and Technical Occupations,0.845178,430727.069539,509628.965476,19
+31-0000,Healthcare Support Occupations,0.840212,93771.946197,111605.095248,16
+33-0000,Protective Service Occupations,0.543691,35202.271749,64746.865057,19
+35-0000,Food Preparation and Serving Related Occupations,0.639862,205104.351838,320544.915641,18
+37-0000,Building and Grounds Cleaning and Maintenance Occupations,0.448438,103751.000067,231360.984882,19
+39-0000,Personal Care and Service Occupations,0.682162,90789.621592,133091.041194,17
+41-0000,Sales and Related Occupations,0.460026,607849.597691,1321337.179107,19
+43-0000,Office and Administrative Support Occupations,0.533896,850905.737106,1593766.969401,19
+45-0000,"Farming, Fishing, and Forestry Occupations",0.684448,59484.809029,86909.117091,18
+47-0000,Construction and Extraction Occupations,0.678050,321001.668443,473418.628117,19
+49-0000,"Installation, Maintenance, and Repair Occupations",0.420359,273731.286903,651184.126325,19
+51-0000,Production Occupations,0.544372,472008.356612,867069.938626,19
+53-0000,Transportation and Material Moving Occupations,0.556603,373559.520693,671141.670700,19

@@ -1,0 +1,93 @@
+group,title,LS,Comp_oj,VA_oj,sectors
+11-1000,Management Occupations (major group),0.520967,389610.146030,747860.191070,19
+11-2000,Management Occupations (major group),0.526021,98608.061885,187460.382920,19
+11-3000,Management Occupations (major group),0.548094,219822.187744,401066.586876,19
+11-9000,Management Occupations (major group),0.423909,128544.604594,303236.005301,19
+13-1000,Business and Financial Operations Occupations (major group),0.617324,144287.142841,233730.167374,19
+13-2000,Business and Financial Operations Occupations (major group),0.514790,163778.316978,318145.586719,19
+15-1000,Computer and Mathematical Science Occupations (major group),0.597069,260731.958414,436686.781519,19
+15-2000,Computer and Mathematical Science Occupations (major group),0.649527,7905.074052,12170.509693,14
+17-1000,Architecture and Engineering Occupations (major group),0.730483,15735.881041,21541.736306,15
+17-2000,Architecture and Engineering Occupations (major group),0.581343,121102.016063,208314.197037,19
+17-3000,Architecture and Engineering Occupations (major group),0.596525,46352.305575,77703.856391,18
+19-1000,"Life, Physical, and Social Science Occupations (major group)",0.709627,9709.015804,13681.858839,15
+19-2000,"Life, Physical, and Social Science Occupations (major group)",0.597729,16394.921366,27428.673228,15
+19-3000,"Life, Physical, and Social Science Occupations (major group)",0.628727,21397.189834,34032.543752,17
+19-4000,"Life, Physical, and Social Science Occupations (major group)",0.548384,9986.600550,18210.954730,15
+21-1000,Community and Social Services Occupations (major group),0.862936,38632.490459,44768.688055,11
+21-2000,Community and Social Services Occupations (major group),0.822081,3223.890485,3921.620743,5
+23-1000,Legal Occupations (major group),0.729899,90347.954271,123781.418322,17
+23-2000,Legal Occupations (major group),0.664059,18347.856352,27629.859469,16
+25-1000,"Education, Training, and Library Occupations (major group)",0.827765,15965.624393,19287.630976,11
+25-2000,"Education, Training, and Library Occupations (major group)",0.836467,58003.479064,69343.392032,8
+25-3000,"Education, Training, and Library Occupations (major group)",0.785923,4685.005395,5961.151121,12
+25-4000,"Education, Training, and Library Occupations (major group)",0.673071,4197.340647,6236.100400,11
+25-9000,"Education, Training, and Library Occupations (major group)",0.836004,12566.795141,15031.985896,13
+27-1000,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)",0.613526,27786.755900,45290.277179,18
+27-2000,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)",0.594505,20796.635976,34981.455552,15
+27-3000,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)",0.507144,33778.007121,66604.339647,19
+27-4000,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)",0.429383,10220.209333,23802.108699,16
+29-1000,Healthcare Practitioner and Technical Occupations (major group),0.849571,315540.629835,371411.724159,18
+29-2000,Healthcare Practitioner and Technical Occupations (major group),0.844448,105261.153443,124650.772485,16
+29-9000,Healthcare Practitioner and Technical Occupations (major group),0.607921,2578.396481,4241.336461,17
+31-1000,Healthcare Support Occupations (major group),0.835517,55298.233585,66184.429084,10
+31-2000,Healthcare Support Occupations (major group),0.884219,5074.171563,5738.588188,5
+31-9000,Healthcare Support Occupations (major group),0.855058,35384.930564,41383.057552,15
+33-1000,Protective Service Occupations (major group),0.805101,177.928713,221.001782,5
+33-2000,Protective Service Occupations (major group),0.754729,305.328784,404.553954,7
+33-3000,Protective Service Occupations (major group),0.797324,857.560201,1075.547374,4
+33-9000,Protective Service Occupations (major group),0.536853,31524.757299,58721.434703,19
+35-1000,Food Preparation and Serving Related Occupations (major group),0.638798,25866.638923,40492.670840,15
+35-2000,Food Preparation and Serving Related Occupations (major group),0.660011,57537.574774,87176.741274,17
+35-3000,Food Preparation and Serving Related Occupations (major group),0.633216,102722.008596,162222.601982,17
+35-9000,Food Preparation and Serving Related Occupations (major group),0.638327,23235.100490,36399.999868,15
+37-1000,Building and Grounds Cleaning and Maintenance Occupations (major group),0.415970,12296.601636,29561.272483,19
+37-2000,Building and Grounds Cleaning and Maintenance Occupations (major group),0.446576,71212.261502,159462.841601,19
+37-3000,Building and Grounds Cleaning and Maintenance Occupations (major group),0.497695,27114.285234,54479.669597,19
+39-1000,Personal Care and Service Occupations (major group),0.702853,7046.365784,10025.370573,14
+39-2000,Personal Care and Service Occupations (major group),0.758258,4334.777188,5716.755032,11
+39-3000,Personal Care and Service Occupations (major group),0.506205,11523.442668,22764.363779,13
+39-4000,Personal Care and Service Occupations (major group),0.808878,1800.990445,2226.529473,2
+39-5000,Personal Care and Service Occupations (major group),0.805730,19665.324450,24406.849759,10
+39-6000,Personal Care and Service Occupations (major group),0.405498,4283.746494,10564.157352,11
+39-9000,Personal Care and Service Occupations (major group),0.793345,37356.164124,47086.922211,15
+41-1000,Sales and Related Occupations (major group),0.469984,91922.331437,195585.888115,19
+41-2000,Sales and Related Occupations (major group),0.483953,214687.241126,443611.877895,19
+41-3000,Sales and Related Occupations (major group),0.567381,87649.202335,154480.429016,17
+41-4000,Sales and Related Occupations (major group),0.526721,160196.707184,304139.789136,19
+41-9000,Sales and Related Occupations (major group),0.208353,44545.557455,213798.884185,18
+43-1000,Office and Administrative Support Occupations (major group),0.533681,92371.190667,173083.009225,19
+43-2000,Office and Administrative Support Occupations (major group),0.555229,9572.026433,17239.794607,19
+43-3000,Office and Administrative Support Occupations (major group),0.528109,156363.294473,296081.450211,19
+43-4000,Office and Administrative Support Occupations (major group),0.539594,207325.871987,384225.395324,19
+43-5000,Office and Administrative Support Occupations (major group),0.561340,117706.895372,209689.288710,19
+43-6000,Office and Administrative Support Occupations (major group),0.531794,168837.282113,317486.300392,19
+43-9000,Office and Administrative Support Occupations (major group),0.524832,151469.807117,288606.187742,19
+45-1000,"Farming, Fishing, and Forestry Occupations (major group)",0.688036,5790.159280,8415.489689,13
+45-2000,"Farming, Fishing, and Forestry Occupations (major group)",0.684595,42817.583929,62544.401506,18
+45-4000,"Farming, Fishing, and Forestry Occupations (major group)",0.692159,11589.774661,16744.375010,7
+47-1000,Construction and Extraction Occupations (major group),0.633401,39236.209331,61945.318390,19
+47-2000,Construction and Extraction Occupations (major group),0.718184,252697.594262,351856.511377,19
+47-3000,Construction and Extraction Occupations (major group),0.779973,14399.029269,18460.939642,15
+47-4000,Construction and Extraction Occupations (major group),0.718742,8109.671642,11283.152640,16
+47-5000,Construction and Extraction Occupations (major group),0.305337,10193.465621,33384.347712,12
+49-1000,"Installation, Maintenance, and Repair Occupations (major group)",0.428137,33287.488788,77749.603670,19
+49-2000,"Installation, Maintenance, and Repair Occupations (major group)",0.488455,35011.355796,71677.710238,18
+49-3000,"Installation, Maintenance, and Repair Occupations (major group)",0.541585,86103.720099,158984.630004,19
+49-9000,"Installation, Maintenance, and Repair Occupations (major group)",0.343927,122781.545892,356999.218366,19
+51-1000,Production Occupations (major group),0.526428,56627.382756,107569.157349,19
+51-2000,Production Occupations (major group),0.550915,74509.835961,135247.332676,15
+51-3000,Production Occupations (major group),0.568774,24142.791142,42447.073898,11
+51-4000,Production Occupations (major group),0.546657,113225.142021,207122.743604,17
+51-5000,Production Occupations (major group),0.530913,21628.244947,40737.798341,14
+51-6000,Production Occupations (major group),0.600263,31828.675365,53024.571560,13
+51-7000,Production Occupations (major group),0.560776,13253.932563,23635.006442,14
+51-8000,Production Occupations (major group),0.370207,16405.289348,44313.774196,16
+51-9000,Production Occupations (major group),0.557452,110382.011190,198011.685428,19
+53-1000,Transportation and Material Moving Occupations (major group),0.552425,23808.634109,43098.363648,19
+53-2000,Transportation and Material Moving Occupations (major group),0.663092,2405.948738,3628.378586,14
+53-3000,Transportation and Material Moving Occupations (major group),0.573881,171830.023062,299417.660776,19
+53-4000,Transportation and Material Moving Occupations (major group),0.669868,7680.666632,11465.937332,4
+53-5000,Transportation and Material Moving Occupations (major group),0.586749,3702.538927,6310.262738,10
+53-6000,Transportation and Material Moving Occupations (major group),0.539411,7619.333311,14125.283469,15
+53-7000,Transportation and Material Moving Occupations (major group),0.552589,170174.438871,307958.519858,19

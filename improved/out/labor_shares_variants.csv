@@ -1,0 +1,1369 @@
+group,Comp_oj,VA_oj,LS,sectors,level,suppressed,years,sector11,title
+11-0000,816671.602778,1593608.797643,0.512467,19,major,drop,1987-2020,keep,Management Occupations
+13-0000,360926.579321,653014.926224,0.552708,19,major,drop,1987-2020,keep,Business and Financial Operations Occupations
+15-0000,264963.029015,443994.622551,0.596771,19,major,drop,1987-2020,keep,Computer and Mathematical Science Occupations
+17-0000,203521.707441,344558.576020,0.590674,19,major,drop,1987-2020,keep,Architecture and Engineering Occupations
+19-0000,63534.781591,102136.938167,0.622055,19,major,drop,1987-2020,keep,"Life, Physical, and Social Science Occupations"
+21-0000,43072.832267,50821.716627,0.847528,13,major,drop,1987-2020,keep,Community and Social Services Occupations
+23-0000,101381.089144,142024.994443,0.713826,17,major,drop,1987-2020,keep,Legal Occupations
+25-0000,97597.432315,118909.703900,0.820769,17,major,drop,1987-2020,keep,"Education, Training, and Library Occupations"
+27-0000,94849.443963,175841.021678,0.539405,19,major,drop,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,430727.069539,509628.965476,0.845178,19,major,drop,1987-2020,keep,Healthcare Practitioner and Technical Occupations
+31-0000,93771.946197,111605.095248,0.840212,16,major,drop,1987-2020,keep,Healthcare Support Occupations
+33-0000,35202.271749,64746.865057,0.543691,19,major,drop,1987-2020,keep,Protective Service Occupations
+35-0000,205104.351838,320544.915641,0.639862,18,major,drop,1987-2020,keep,Food Preparation and Serving Related Occupations
+37-0000,103751.000067,231360.984882,0.448438,19,major,drop,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,90789.621592,133091.041194,0.682162,17,major,drop,1987-2020,keep,Personal Care and Service Occupations
+41-0000,607849.597691,1321337.179107,0.460026,19,major,drop,1987-2020,keep,Sales and Related Occupations
+43-0000,850905.737106,1593766.969401,0.533896,19,major,drop,1987-2020,keep,Office and Administrative Support Occupations
+45-0000,59484.809029,86909.117091,0.684448,18,major,drop,1987-2020,keep,"Farming, Fishing, and Forestry Occupations"
+47-0000,321001.668443,473418.628117,0.678050,19,major,drop,1987-2020,keep,Construction and Extraction Occupations
+49-0000,273731.286903,651184.126325,0.420359,19,major,drop,1987-2020,keep,"Installation, Maintenance, and Repair Occupations"
+51-0000,472008.356612,867069.938626,0.544372,19,major,drop,1987-2020,keep,Production Occupations
+53-0000,373559.520693,671141.670700,0.556603,19,major,drop,1987-2020,keep,Transportation and Material Moving Occupations
+11-0000,809664.814754,1583584.822992,0.511286,18,major,drop,1987-2020,drop,Management Occupations
+13-0000,360173.887575,651938.118569,0.552466,18,major,drop,1987-2020,drop,Business and Financial Operations Occupations
+15-0000,264788.210173,443744.525126,0.596713,18,major,drop,1987-2020,drop,Computer and Mathematical Science Occupations
+17-0000,203415.053509,344405.995936,0.590626,18,major,drop,1987-2020,drop,Architecture and Engineering Occupations
+19-0000,62638.453645,100854.643259,0.621077,18,major,drop,1987-2020,drop,"Life, Physical, and Social Science Occupations"
+21-0000,43072.832267,50821.716627,0.847528,13,major,drop,1987-2020,drop,Community and Social Services Occupations
+23-0000,101381.089144,142024.994443,0.713826,17,major,drop,1987-2020,drop,Legal Occupations
+25-0000,97557.157265,118852.086046,0.820828,16,major,drop,1987-2020,drop,"Education, Training, and Library Occupations"
+27-0000,94793.691840,175761.262184,0.539332,18,major,drop,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,430490.050990,509289.884584,0.845275,18,major,drop,1987-2020,drop,Healthcare Practitioner and Technical Occupations
+31-0000,93738.874868,111557.783104,0.840272,15,major,drop,1987-2020,drop,Healthcare Support Occupations
+33-0000,35095.483147,64594.092313,0.543323,18,major,drop,1987-2020,drop,Protective Service Occupations
+35-0000,205090.570278,320525.199615,0.639858,17,major,drop,1987-2020,drop,Food Preparation and Serving Related Occupations
+37-0000,102496.453112,229566.218603,0.446479,18,major,drop,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,89645.521396,131454.281051,0.681952,16,major,drop,1987-2020,drop,Personal Care and Service Occupations
+41-0000,606870.479934,1319936.444342,0.459773,18,major,drop,1987-2020,drop,Sales and Related Occupations
+43-0000,845806.166883,1586471.477875,0.533137,18,major,drop,1987-2020,drop,Office and Administrative Support Occupations
+45-0000,4808.244699,8688.327060,0.553414,17,major,drop,1987-2020,drop,"Farming, Fishing, and Forestry Occupations"
+47-0000,320354.277310,472492.464476,0.678009,18,major,drop,1987-2020,drop,Construction and Extraction Occupations
+49-0000,271183.824290,647539.703151,0.418791,18,major,drop,1987-2020,drop,"Installation, Maintenance, and Repair Occupations"
+51-0000,468538.029513,862105.257128,0.543481,18,major,drop,1987-2020,drop,Production Occupations
+53-0000,362078.274585,654716.495635,0.553031,18,major,drop,1987-2020,drop,Transportation and Material Moving Occupations
+11-0000,779920.923916,1518484.927592,0.513618,19,major,drop,1987-2018,keep,Management Occupations
+13-0000,342890.362343,619434.883626,0.553554,19,major,drop,1987-2018,keep,Business and Financial Operations Occupations
+15-0000,251487.511461,420742.960490,0.597722,19,major,drop,1987-2018,keep,Computer and Mathematical Science Occupations
+17-0000,195074.125070,330233.356439,0.590716,19,major,drop,1987-2018,keep,Architecture and Engineering Occupations
+19-0000,60527.361741,97541.142394,0.620532,19,major,drop,1987-2018,keep,"Life, Physical, and Social Science Occupations"
+21-0000,40763.235412,48180.240203,0.846057,13,major,drop,1987-2018,keep,Community and Social Services Occupations
+23-0000,95438.406832,133833.422554,0.713113,17,major,drop,1987-2018,keep,Legal Occupations
+25-0000,91818.093440,112279.873424,0.817761,17,major,drop,1987-2018,keep,"Education, Training, and Library Occupations"
+27-0000,90213.198206,166804.990519,0.540830,19,major,drop,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,407392.770121,482203.269174,0.844857,19,major,drop,1987-2018,keep,Healthcare Practitioner and Technical Occupations
+31-0000,88649.222359,105561.520984,0.839787,16,major,drop,1987-2018,keep,Healthcare Support Occupations
+33-0000,33419.978175,61479.517740,0.543595,19,major,drop,1987-2018,keep,Protective Service Occupations
+35-0000,195855.476537,305984.974879,0.640082,18,major,drop,1987-2018,keep,Food Preparation and Serving Related Occupations
+37-0000,98603.046782,219898.972720,0.448402,19,major,drop,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,86564.752813,127212.893833,0.680472,17,major,drop,1987-2018,keep,Personal Care and Service Occupations
+41-0000,584088.020944,1260840.127298,0.463253,19,major,drop,1987-2018,keep,Sales and Related Occupations
+43-0000,810758.993070,1515424.558861,0.535005,19,major,drop,1987-2018,keep,Office and Administrative Support Occupations
+45-0000,58052.823639,85095.682054,0.682206,18,major,drop,1987-2018,keep,"Farming, Fishing, and Forestry Occupations"
+47-0000,307007.857406,452850.360061,0.677945,19,major,drop,1987-2018,keep,Construction and Extraction Occupations
+49-0000,263188.695189,623633.139162,0.422025,19,major,drop,1987-2018,keep,"Installation, Maintenance, and Repair Occupations"
+51-0000,460031.371998,840264.203422,0.547484,19,major,drop,1987-2018,keep,Production Occupations
+53-0000,358393.772548,643591.920070,0.556865,19,major,drop,1987-2018,keep,Transportation and Material Moving Occupations
+11-0000,773075.833438,1508648.056296,0.512430,18,major,drop,1987-2018,drop,Management Occupations
+13-0000,342155.040668,618378.175217,0.553310,18,major,drop,1987-2018,drop,Business and Financial Operations Occupations
+15-0000,251316.726960,420497.531280,0.597665,18,major,drop,1987-2018,drop,Computer and Mathematical Science Occupations
+17-0000,194969.932419,330083.624351,0.590668,18,major,drop,1987-2018,drop,Architecture and Engineering Occupations
+19-0000,59651.718599,96282.782271,0.619547,18,major,drop,1987-2018,drop,"Life, Physical, and Social Science Occupations"
+21-0000,40763.235412,48180.240203,0.846057,13,major,drop,1987-2018,drop,Community and Social Services Occupations
+23-0000,95438.406832,133833.422554,0.713113,17,major,drop,1987-2018,drop,Legal Occupations
+25-0000,91778.747827,112223.331042,0.817822,16,major,drop,1987-2018,drop,"Education, Training, and Library Occupations"
+27-0000,90158.732690,166726.719782,0.540758,18,major,drop,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,407161.221312,481870.517425,0.844960,18,major,drop,1987-2018,drop,Healthcare Practitioner and Technical Occupations
+31-0000,88616.914226,105515.091949,0.839851,15,major,drop,1987-2018,drop,Healthcare Support Occupations
+33-0000,33315.653963,61329.596589,0.543223,18,major,drop,1987-2018,drop,Protective Service Occupations
+35-0000,195842.013018,305965.626865,0.640078,17,major,drop,1987-2018,drop,Food Preparation and Serving Related Occupations
+37-0000,97377.451347,218137.706803,0.446404,18,major,drop,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,85447.055327,125606.684777,0.680275,16,major,drop,1987-2018,drop,Personal Care and Service Occupations
+41-0000,583131.498553,1259465.538068,0.462999,18,major,drop,1987-2018,drop,Sales and Related Occupations
+43-0000,805777.107010,1508265.241956,0.534241,18,major,drop,1987-2018,drop,Office and Administrative Support Occupations
+45-0000,4638.045199,8334.928862,0.556459,17,major,drop,1987-2018,drop,"Farming, Fishing, and Forestry Occupations"
+47-0000,306375.406294,451941.483807,0.677909,18,major,drop,1987-2018,drop,Construction and Extraction Occupations
+49-0000,260700.021061,620056.741280,0.420445,18,major,drop,1987-2018,drop,"Installation, Maintenance, and Repair Occupations"
+51-0000,456641.130578,835392.190611,0.546619,18,major,drop,1987-2018,drop,Production Occupations
+53-0000,347177.482267,627473.330514,0.553294,18,major,drop,1987-2018,drop,Transportation and Material Moving Occupations
+11-0000,743753.201834,1443409.578744,0.515275,19,major,drop,1987-2016,keep,Management Occupations
+13-0000,325262.750338,585538.746900,0.555493,19,major,drop,1987-2016,keep,Business and Financial Operations Occupations
+15-0000,238686.572468,394701.064758,0.604727,19,major,drop,1987-2016,keep,Computer and Mathematical Science Occupations
+17-0000,187089.398148,315797.757981,0.592434,19,major,drop,1987-2016,keep,Architecture and Engineering Occupations
+19-0000,57620.971187,92636.592827,0.622011,19,major,drop,1987-2016,keep,"Life, Physical, and Social Science Occupations"
+21-0000,38499.173984,44581.526773,0.863568,13,major,drop,1987-2016,keep,Community and Social Services Occupations
+23-0000,89857.376614,124056.536612,0.724326,17,major,drop,1987-2016,keep,Legal Occupations
+25-0000,85719.736488,96478.681521,0.888484,17,major,drop,1987-2016,keep,"Education, Training, and Library Occupations"
+27-0000,85685.972014,155682.394901,0.550390,19,major,drop,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,384905.828225,446740.352843,0.861587,19,major,drop,1987-2016,keep,Healthcare Practitioner and Technical Occupations
+31-0000,83707.168265,97724.318293,0.856564,16,major,drop,1987-2016,keep,Healthcare Support Occupations
+33-0000,31609.674997,58067.491976,0.544361,19,major,drop,1987-2016,keep,Protective Service Occupations
+35-0000,184557.381014,284891.385223,0.647817,18,major,drop,1987-2016,keep,Food Preparation and Serving Related Occupations
+37-0000,93258.759849,207666.765639,0.449079,19,major,drop,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,82171.982034,119664.330929,0.686687,17,major,drop,1987-2016,keep,Personal Care and Service Occupations
+41-0000,560652.134639,1204832.104195,0.465336,19,major,drop,1987-2016,keep,Sales and Related Occupations
+43-0000,771539.405217,1435288.320153,0.537550,19,major,drop,1987-2016,keep,Office and Administrative Support Occupations
+45-0000,55305.073608,84529.804910,0.654267,18,major,drop,1987-2016,keep,"Farming, Fishing, and Forestry Occupations"
+47-0000,293958.355979,441312.992654,0.666099,19,major,drop,1987-2016,keep,Construction and Extraction Occupations
+49-0000,252933.520140,597312.137177,0.423453,19,major,drop,1987-2016,keep,"Installation, Maintenance, and Repair Occupations"
+51-0000,448362.405068,819664.673730,0.547007,19,major,drop,1987-2016,keep,Production Occupations
+53-0000,344217.757890,615792.741262,0.558983,19,major,drop,1987-2016,keep,Transportation and Material Moving Occupations
+11-0000,737238.579845,1433600.197415,0.514257,18,major,drop,1987-2016,drop,Management Occupations
+13-0000,324562.928654,584484.991551,0.555297,18,major,drop,1987-2016,drop,Business and Financial Operations Occupations
+15-0000,238524.033132,394456.321421,0.604691,18,major,drop,1987-2016,drop,Computer and Mathematical Science Occupations
+17-0000,186990.235729,315648.444332,0.592400,18,major,drop,1987-2016,drop,Architecture and Engineering Occupations
+19-0000,56787.602499,91381.749298,0.621433,18,major,drop,1987-2016,drop,"Life, Physical, and Social Science Occupations"
+21-0000,38499.173984,44581.526773,0.863568,13,major,drop,1987-2016,drop,Community and Social Services Occupations
+23-0000,89857.376614,124056.536612,0.724326,17,major,drop,1987-2016,drop,Legal Occupations
+25-0000,85682.290411,96422.297151,0.888615,16,major,drop,1987-2016,drop,"Education, Training, and Library Occupations"
+27-0000,85634.135994,155604.342898,0.550333,18,major,drop,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,384685.458171,446408.530997,0.861734,18,major,drop,1987-2016,drop,Healthcare Practitioner and Technical Occupations
+31-0000,83676.419910,97678.019008,0.856656,15,major,drop,1987-2016,drop,Healthcare Support Occupations
+33-0000,31510.387368,57917.989792,0.544052,18,major,drop,1987-2016,drop,Protective Service Occupations
+35-0000,184544.567489,284872.091278,0.647816,17,major,drop,1987-2016,drop,Food Preparation and Serving Related Occupations
+37-0000,92092.333927,205910.421729,0.447245,18,major,drop,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,81108.244945,118062.610559,0.686993,16,major,drop,1987-2016,drop,Personal Care and Service Occupations
+41-0000,559741.791405,1203461.356370,0.465110,18,major,drop,1987-2016,drop,Sales and Related Occupations
+43-0000,766798.035534,1428149.010562,0.536917,18,major,drop,1987-2016,drop,Office and Administrative Support Occupations
+45-0000,4469.063295,7983.566117,0.559783,17,major,drop,1987-2016,drop,"Farming, Fishing, and Forestry Occupations"
+47-0000,293356.438452,440406.656331,0.666104,18,major,drop,1987-2016,drop,Construction and Extraction Occupations
+49-0000,250564.994662,593745.733840,0.422007,18,major,drop,1987-2016,drop,"Installation, Maintenance, and Repair Occupations"
+51-0000,445135.838324,814806.276169,0.546309,18,major,drop,1987-2016,drop,Production Occupations
+53-0000,333542.969657,599719.196463,0.556165,18,major,drop,1987-2016,drop,Transportation and Material Moving Occupations
+11-0000,815725.324079,1591512.780461,0.512547,19,major,fill,1987-2020,keep,Management Occupations
+13-0000,360536.633271,652228.249039,0.552777,19,major,fill,1987-2020,keep,Business and Financial Operations Occupations
+15-0000,264410.622105,442819.259504,0.597107,19,major,fill,1987-2020,keep,Computer and Mathematical Science Occupations
+17-0000,203956.087507,345578.808008,0.590187,19,major,fill,1987-2020,keep,Architecture and Engineering Occupations
+19-0000,64052.279699,103347.842396,0.619774,19,major,fill,1987-2020,keep,"Life, Physical, and Social Science Occupations"
+21-0000,43047.734536,50792.642943,0.847519,13,major,fill,1987-2020,keep,Community and Social Services Occupations
+23-0000,102253.105478,143843.384947,0.710864,17,major,fill,1987-2020,keep,Legal Occupations
+25-0000,97604.148048,119201.342576,0.818818,17,major,fill,1987-2020,keep,"Education, Training, and Library Occupations"
+27-0000,94480.440133,175010.900838,0.539855,19,major,fill,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,430798.298411,510685.749062,0.843568,19,major,fill,1987-2020,keep,Healthcare Practitioner and Technical Occupations
+31-0000,93730.490693,111560.413196,0.840177,16,major,fill,1987-2020,keep,Healthcare Support Occupations
+33-0000,35390.887226,65109.744608,0.543557,19,major,fill,1987-2020,keep,Protective Service Occupations
+35-0000,205072.892088,320501.238997,0.639851,18,major,fill,1987-2020,keep,Food Preparation and Serving Related Occupations
+37-0000,103672.317171,231153.654208,0.448500,19,major,fill,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,91153.099487,134239.019430,0.679036,17,major,fill,1987-2020,keep,Personal Care and Service Occupations
+41-0000,607138.668809,1319634.951295,0.460081,19,major,fill,1987-2020,keep,Sales and Related Occupations
+43-0000,849857.421849,1591579.216109,0.533971,19,major,fill,1987-2020,keep,Office and Administrative Support Occupations
+45-0000,59557.276983,87012.324045,0.684469,18,major,fill,1987-2020,keep,"Farming, Fishing, and Forestry Occupations"
+47-0000,322291.588484,475211.705741,0.678206,19,major,fill,1987-2020,keep,Construction and Extraction Occupations
+49-0000,273807.692738,651328.241034,0.420384,19,major,fill,1987-2020,keep,"Installation, Maintenance, and Repair Occupations"
+51-0000,472064.104616,867154.060297,0.544383,19,major,fill,1987-2020,keep,Production Occupations
+53-0000,373804.621883,671211.265385,0.556911,19,major,fill,1987-2020,keep,Transportation and Material Moving Occupations
+11-0000,808724.896309,1581497.904846,0.511366,18,major,fill,1987-2020,drop,Management Occupations
+13-0000,359784.624764,651152.418832,0.552535,18,major,fill,1987-2020,drop,Business and Financial Operations Occupations
+15-0000,264235.961951,442569.389099,0.597050,18,major,fill,1987-2020,drop,Computer and Mathematical Science Occupations
+17-0000,203849.530387,345426.366425,0.590139,18,major,fill,1987-2020,drop,Architecture and Engineering Occupations
+19-0000,63156.765375,102066.711462,0.618779,18,major,fill,1987-2020,drop,"Life, Physical, and Social Science Occupations"
+21-0000,43047.734536,50792.642943,0.847519,13,major,fill,1987-2020,drop,Community and Social Services Occupations
+23-0000,102253.105478,143843.384947,0.710864,17,major,fill,1987-2020,drop,Legal Occupations
+25-0000,97563.909557,119143.777024,0.818875,16,major,fill,1987-2020,drop,"Education, Training, and Library Occupations"
+27-0000,94424.738617,174931.213743,0.539782,18,major,fill,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,430561.495009,510346.975962,0.843664,18,major,fill,1987-2020,drop,Healthcare Practitioner and Technical Occupations
+31-0000,93697.449384,111513.143999,0.840237,15,major,fill,1987-2020,drop,Healthcare Support Occupations
+33-0000,35284.195559,64957.110540,0.543192,18,major,fill,1987-2020,drop,Protective Service Occupations
+35-0000,205059.123038,320481.540868,0.639847,17,major,fill,1987-2020,drop,Food Preparation and Serving Related Occupations
+37-0000,102418.909002,229360.517086,0.446541,18,major,fill,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,90010.037822,132603.745019,0.678790,16,major,fill,1987-2020,drop,Personal Care and Service Occupations
+41-0000,606160.439824,1318235.488016,0.459827,18,major,fill,1987-2020,drop,Sales and Related Occupations
+43-0000,844762.480645,1584290.346901,0.533212,18,major,fill,1987-2020,drop,Office and Administrative Support Occupations
+45-0000,4930.344068,8862.537168,0.556313,17,major,fill,1987-2020,drop,"Farming, Fishing, and Forestry Occupations"
+47-0000,321562.432079,474168.567958,0.678161,18,major,fill,1987-2020,drop,Construction and Extraction Occupations
+49-0000,271262.542527,647687.126003,0.418817,18,major,fill,1987-2020,drop,"Installation, Maintenance, and Repair Occupations"
+51-0000,468596.927628,862193.885376,0.543494,18,major,fill,1987-2020,drop,Production Occupations
+53-0000,362333.797617,654800.999901,0.553349,18,major,fill,1987-2020,drop,Transportation and Material Moving Occupations
+11-0000,779021.675689,1516498.821331,0.513698,19,major,fill,1987-2018,keep,Management Occupations
+13-0000,342520.839321,618690.869227,0.553622,19,major,fill,1987-2018,keep,Business and Financial Operations Occupations
+15-0000,250964.444577,419633.968055,0.598056,19,major,fill,1987-2018,keep,Computer and Mathematical Science Occupations
+17-0000,195486.371070,331196.531197,0.590243,19,major,fill,1987-2018,keep,Architecture and Engineering Occupations
+19-0000,61020.118115,98686.775956,0.618321,19,major,fill,1987-2018,keep,"Life, Physical, and Social Science Occupations"
+21-0000,40739.441834,48152.591129,0.846049,13,major,fill,1987-2018,keep,Community and Social Services Occupations
+23-0000,96273.720090,135561.546568,0.710185,17,major,fill,1987-2018,keep,Legal Occupations
+25-0000,91824.616331,112556.807170,0.815807,17,major,fill,1987-2018,keep,"Education, Training, and Library Occupations"
+27-0000,89862.762920,166020.498930,0.541275,19,major,fill,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,407463.072259,483208.121696,0.843245,19,major,fill,1987-2018,keep,Healthcare Practitioner and Technical Occupations
+31-0000,88610.062704,105519.226797,0.839753,16,major,fill,1987-2018,keep,Healthcare Support Occupations
+33-0000,33599.844569,61824.173442,0.543474,19,major,fill,1987-2018,keep,Protective Service Occupations
+35-0000,195826.979363,305944.730272,0.640073,18,major,fill,1987-2018,keep,Food Preparation and Serving Related Occupations
+37-0000,98528.144033,219701.851925,0.448463,19,major,fill,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,86910.512001,128302.971525,0.677385,17,major,fill,1987-2018,keep,Personal Care and Service Occupations
+41-0000,583407.519762,1259221.768856,0.463308,19,major,fill,1987-2018,keep,Sales and Related Occupations
+43-0000,809762.790041,1513350.861166,0.535079,19,major,fill,1987-2018,keep,Office and Administrative Support Occupations
+45-0000,58121.812980,85193.350161,0.682234,18,major,fill,1987-2018,keep,"Farming, Fishing, and Forestry Occupations"
+47-0000,308234.199486,454560.280904,0.678093,19,major,fill,1987-2018,keep,Construction and Extraction Occupations
+49-0000,263259.570096,623764.076059,0.422050,19,major,fill,1987-2018,keep,"Installation, Maintenance, and Repair Occupations"
+51-0000,460082.867872,840342.434874,0.547495,19,major,fill,1987-2018,keep,Production Occupations
+53-0000,358618.634885,643644.680258,0.557169,19,major,fill,1987-2018,keep,Transportation and Material Moving Occupations
+11-0000,772182.798687,1506670.879233,0.512509,18,major,fill,1987-2018,drop,Management Occupations
+13-0000,341786.185118,617635.120020,0.553379,18,major,fill,1987-2018,drop,Business and Financial Operations Occupations
+15-0000,250793.815103,419388.761628,0.597998,18,major,fill,1987-2018,drop,Computer and Mathematical Science Occupations
+17-0000,195382.272998,331046.935025,0.590195,18,major,fill,1987-2018,drop,Architecture and Engineering Occupations
+19-0000,60145.269817,97429.558081,0.617321,18,major,fill,1987-2018,drop,"Life, Physical, and Social Science Occupations"
+21-0000,40739.441834,48152.591129,0.846049,13,major,fill,1987-2018,drop,Community and Social Services Occupations
+23-0000,96273.720090,135561.546568,0.710185,17,major,fill,1987-2018,drop,Legal Occupations
+25-0000,91785.306434,112500.316113,0.815867,16,major,fill,1987-2018,drop,"Education, Training, and Library Occupations"
+27-0000,89808.346844,165942.299242,0.541202,18,major,fill,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,407231.733634,482875.671995,0.843347,18,major,fill,1987-2018,drop,Healthcare Practitioner and Technical Occupations
+31-0000,88577.783898,105472.839907,0.839816,15,major,fill,1987-2018,drop,Healthcare Support Occupations
+33-0000,33495.615055,61674.388378,0.543104,18,major,fill,1987-2018,drop,Protective Service Occupations
+35-0000,195813.528065,305925.399821,0.640070,17,major,fill,1987-2018,drop,Food Preparation and Serving Related Occupations
+37-0000,97303.661104,217942.184758,0.446465,18,major,fill,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,85793.829080,126698.220469,0.677151,16,major,fill,1987-2018,drop,Personal Care and Service Occupations
+41-0000,582451.865633,1257848.427378,0.463054,18,major,fill,1987-2018,drop,Sales and Related Occupations
+43-0000,804785.426176,1506198.042969,0.534316,18,major,fill,1987-2018,drop,Office and Administrative Support Occupations
+45-0000,4755.520597,8502.274807,0.559323,17,major,fill,1987-2018,drop,"Farming, Fishing, and Forestry Occupations"
+47-0000,307521.870021,453536.613898,0.678053,18,major,fill,1987-2018,drop,Construction and Extraction Occupations
+49-0000,260773.155006,620190.924572,0.420472,18,major,fill,1987-2018,drop,"Installation, Maintenance, and Repair Occupations"
+51-0000,456695.703867,835474.844522,0.546630,18,major,fill,1987-2018,drop,Production Occupations
+53-0000,347412.525938,627540.721987,0.553610,18,major,fill,1987-2018,drop,Transportation and Material Moving Occupations
+11-0000,742898.029355,1441551.987532,0.515346,19,major,fill,1987-2016,keep,Management Occupations
+13-0000,324912.216932,584845.161481,0.555553,19,major,fill,1987-2016,keep,Business and Financial Operations Occupations
+15-0000,238189.721612,393671.938047,0.605046,19,major,fill,1987-2016,keep,Computer and Mathematical Science Occupations
+17-0000,187481.828771,316692.597798,0.591999,19,major,fill,1987-2016,keep,Architecture and Engineering Occupations
+19-0000,58091.254791,93705.225564,0.619936,19,major,fill,1987-2016,keep,"Life, Physical, and Social Science Occupations"
+21-0000,38476.637539,44556.024108,0.863556,13,major,fill,1987-2016,keep,Community and Social Services Occupations
+23-0000,90656.805884,125673.849299,0.721366,17,major,fill,1987-2016,keep,Legal Occupations
+25-0000,85726.224994,96742.835504,0.886125,17,major,fill,1987-2016,keep,"Education, Training, and Library Occupations"
+27-0000,85353.018813,154955.168919,0.550824,19,major,fill,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,384975.907780,447694.540868,0.859908,19,major,fill,1987-2016,keep,Healthcare Practitioner and Technical Occupations
+31-0000,83670.021904,97685.682436,0.856523,16,major,fill,1987-2016,keep,Healthcare Support Occupations
+33-0000,31781.944957,58389.655516,0.544308,19,major,fill,1987-2016,keep,Protective Service Occupations
+35-0000,184533.118355,284861.689257,0.647799,18,major,fill,1987-2016,keep,Food Preparation and Serving Related Occupations
+37-0000,93188.014606,207481.324806,0.449139,19,major,fill,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,82501.296859,120698.337816,0.683533,17,major,fill,1987-2016,keep,Personal Care and Service Occupations
+41-0000,560000.474839,1203304.034672,0.465386,19,major,fill,1987-2016,keep,Sales and Related Occupations
+43-0000,770591.442107,1433347.900675,0.537616,19,major,fill,1987-2016,keep,Office and Administrative Support Occupations
+45-0000,55371.120932,84618.381273,0.654363,18,major,fill,1987-2016,keep,"Farming, Fishing, and Forestry Occupations"
+47-0000,295125.305044,442921.541393,0.666315,19,major,fill,1987-2016,keep,Construction and Extraction Occupations
+49-0000,252999.805503,597423.250392,0.423485,19,major,fill,1987-2016,keep,"Installation, Maintenance, and Repair Occupations"
+51-0000,448410.607861,819733.813325,0.547020,19,major,fill,1987-2016,keep,Production Occupations
+53-0000,344419.800562,615815.359317,0.559291,19,major,fill,1987-2016,keep,Transportation and Material Moving Occupations
+11-0000,736389.320867,1431751.510448,0.514328,18,major,fill,1987-2016,drop,Management Occupations
+13-0000,324213.030495,583792.362655,0.555357,18,major,fill,1987-2016,drop,Business and Financial Operations Occupations
+15-0000,238027.329818,393427.416870,0.605010,18,major,fill,1987-2016,drop,Computer and Mathematical Science Occupations
+17-0000,187382.756364,316543.419685,0.591965,18,major,fill,1987-2016,drop,Architecture and Engineering Occupations
+19-0000,57258.642574,92451.521091,0.619337,18,major,fill,1987-2016,drop,"Life, Physical, and Social Science Occupations"
+21-0000,38476.637539,44556.024108,0.863556,13,major,fill,1987-2016,drop,Community and Social Services Occupations
+23-0000,90656.805884,125673.849299,0.721366,17,major,fill,1987-2016,drop,Legal Occupations
+25-0000,85688.812907,96686.502316,0.886254,16,major,fill,1987-2016,drop,"Education, Training, and Library Occupations"
+27-0000,85301.229845,154877.187766,0.550767,18,major,fill,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations"
+29-0000,384755.737762,447363.020226,0.860053,18,major,fill,1987-2016,drop,Healthcare Practitioner and Technical Occupations
+31-0000,83639.301460,97639.425178,0.856614,15,major,fill,1987-2016,drop,Healthcare Support Occupations
+33-0000,31682.747453,58240.289039,0.544001,18,major,fill,1987-2016,drop,Protective Service Occupations
+35-0000,184520.316462,284842.412826,0.647798,17,major,fill,1987-2016,drop,Food Preparation and Serving Related Occupations
+37-0000,92022.647481,205726.575177,0.447306,18,major,fill,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations
+39-0000,81438.525353,119098.071372,0.683794,16,major,fill,1987-2016,drop,Personal Care and Service Occupations
+41-0000,559090.957948,1201934.531113,0.465159,18,major,fill,1987-2016,drop,Sales and Related Occupations
+43-0000,765854.376295,1426215.071631,0.536984,18,major,fill,1987-2016,drop,Office and Administrative Support Occupations
+45-0000,4581.255858,8141.625598,0.562695,17,major,fill,1987-2016,drop,"Farming, Fishing, and Forestry Occupations"
+47-0000,294447.365547,441900.735112,0.666320,18,major,fill,1987-2016,drop,Construction and Extraction Occupations
+49-0000,250633.430000,593860.084377,0.422041,18,major,fill,1987-2016,drop,"Installation, Maintenance, and Repair Occupations"
+51-0000,445186.969960,814879.825865,0.546322,18,major,fill,1987-2016,drop,Production Occupations
+53-0000,333754.702127,599756.404916,0.556484,18,major,fill,1987-2016,drop,Transportation and Material Moving Occupations
+11-1000,389610.146030,747860.191070,0.520967,19,minor,drop,1987-2020,keep,Management Occupations (major group)
+11-2000,98608.061885,187460.382920,0.526021,19,minor,drop,1987-2020,keep,Management Occupations (major group)
+11-3000,219822.187744,401066.586876,0.548094,19,minor,drop,1987-2020,keep,Management Occupations (major group)
+11-9000,128544.604594,303236.005301,0.423909,19,minor,drop,1987-2020,keep,Management Occupations (major group)
+13-1000,144287.142841,233730.167374,0.617324,19,minor,drop,1987-2020,keep,Business and Financial Operations Occupations (major group)
+13-2000,163778.316978,318145.586719,0.514790,19,minor,drop,1987-2020,keep,Business and Financial Operations Occupations (major group)
+15-1000,260731.958414,436686.781519,0.597069,19,minor,drop,1987-2020,keep,Computer and Mathematical Science Occupations (major group)
+15-2000,7905.074052,12170.509693,0.649527,14,minor,drop,1987-2020,keep,Computer and Mathematical Science Occupations (major group)
+17-1000,15735.881041,21541.736306,0.730483,15,minor,drop,1987-2020,keep,Architecture and Engineering Occupations (major group)
+17-2000,121102.016063,208314.197037,0.581343,19,minor,drop,1987-2020,keep,Architecture and Engineering Occupations (major group)
+17-3000,46352.305575,77703.856391,0.596525,18,minor,drop,1987-2020,keep,Architecture and Engineering Occupations (major group)
+19-1000,9709.015804,13681.858839,0.709627,15,minor,drop,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,16394.921366,27428.673228,0.597729,15,minor,drop,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,21397.189834,34032.543752,0.628727,17,minor,drop,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,9986.600550,18210.954730,0.548384,15,minor,drop,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,38632.490459,44768.688055,0.862936,11,minor,drop,1987-2020,keep,Community and Social Services Occupations (major group)
+21-2000,3223.890485,3921.620743,0.822081,5,minor,drop,1987-2020,keep,Community and Social Services Occupations (major group)
+23-1000,90347.954271,123781.418322,0.729899,17,minor,drop,1987-2020,keep,Legal Occupations (major group)
+23-2000,18347.856352,27629.859469,0.664059,16,minor,drop,1987-2020,keep,Legal Occupations (major group)
+25-1000,15965.624393,19287.630976,0.827765,11,minor,drop,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-2000,58003.479064,69343.392032,0.836467,8,minor,drop,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-3000,4685.005395,5961.151121,0.785923,12,minor,drop,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-4000,4197.340647,6236.100400,0.673071,11,minor,drop,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-9000,12566.795141,15031.985896,0.836004,13,minor,drop,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+27-1000,27786.755900,45290.277179,0.613526,18,minor,drop,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,20796.635976,34981.455552,0.594505,15,minor,drop,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,33778.007121,66604.339647,0.507144,19,minor,drop,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,10220.209333,23802.108699,0.429383,16,minor,drop,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,315540.629835,371411.724159,0.849571,18,minor,drop,1987-2020,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,105261.153443,124650.772485,0.844448,16,minor,drop,1987-2020,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2578.396481,4241.336461,0.607921,17,minor,drop,1987-2020,keep,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,55298.233585,66184.429084,0.835517,10,minor,drop,1987-2020,keep,Healthcare Support Occupations (major group)
+31-2000,5074.171563,5738.588188,0.884219,5,minor,drop,1987-2020,keep,Healthcare Support Occupations (major group)
+31-9000,35384.930564,41383.057552,0.855058,15,minor,drop,1987-2020,keep,Healthcare Support Occupations (major group)
+33-1000,177.928713,221.001782,0.805101,5,minor,drop,1987-2020,keep,Protective Service Occupations (major group)
+33-2000,305.328784,404.553954,0.754729,7,minor,drop,1987-2020,keep,Protective Service Occupations (major group)
+33-3000,857.560201,1075.547374,0.797324,4,minor,drop,1987-2020,keep,Protective Service Occupations (major group)
+33-9000,31524.757299,58721.434703,0.536853,19,minor,drop,1987-2020,keep,Protective Service Occupations (major group)
+35-1000,25866.638923,40492.670840,0.638798,15,minor,drop,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+35-2000,57537.574774,87176.741274,0.660011,17,minor,drop,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+35-3000,102722.008596,162222.601982,0.633216,17,minor,drop,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+35-9000,23235.100490,36399.999868,0.638327,15,minor,drop,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+37-1000,12296.601636,29561.272483,0.415970,19,minor,drop,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,71212.261502,159462.841601,0.446576,19,minor,drop,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,27114.285234,54479.669597,0.497695,19,minor,drop,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,7046.365784,10025.370573,0.702853,14,minor,drop,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-2000,4334.777188,5716.755032,0.758258,11,minor,drop,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-3000,11523.442668,22764.363779,0.506205,13,minor,drop,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-4000,1800.990445,2226.529473,0.808878,2,minor,drop,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-5000,19665.324450,24406.849759,0.805730,10,minor,drop,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-6000,4283.746494,10564.157352,0.405498,11,minor,drop,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-9000,37356.164124,47086.922211,0.793345,15,minor,drop,1987-2020,keep,Personal Care and Service Occupations (major group)
+41-1000,91922.331437,195585.888115,0.469984,19,minor,drop,1987-2020,keep,Sales and Related Occupations (major group)
+41-2000,214687.241126,443611.877895,0.483953,19,minor,drop,1987-2020,keep,Sales and Related Occupations (major group)
+41-3000,87649.202335,154480.429016,0.567381,17,minor,drop,1987-2020,keep,Sales and Related Occupations (major group)
+41-4000,160196.707184,304139.789136,0.526721,19,minor,drop,1987-2020,keep,Sales and Related Occupations (major group)
+41-9000,44545.557455,213798.884185,0.208353,18,minor,drop,1987-2020,keep,Sales and Related Occupations (major group)
+43-1000,92371.190667,173083.009225,0.533681,19,minor,drop,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-2000,9572.026433,17239.794607,0.555229,19,minor,drop,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-3000,156363.294473,296081.450211,0.528109,19,minor,drop,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-4000,207325.871987,384225.395324,0.539594,19,minor,drop,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-5000,117706.895372,209689.288710,0.561340,19,minor,drop,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-6000,168837.282113,317486.300392,0.531794,19,minor,drop,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-9000,151469.807117,288606.187742,0.524832,19,minor,drop,1987-2020,keep,Office and Administrative Support Occupations (major group)
+45-1000,5790.159280,8415.489689,0.688036,13,minor,drop,1987-2020,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,42817.583929,62544.401506,0.684595,18,minor,drop,1987-2020,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,11589.774661,16744.375010,0.692159,7,minor,drop,1987-2020,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,39236.209331,61945.318390,0.633401,19,minor,drop,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-2000,252697.594262,351856.511377,0.718184,19,minor,drop,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-3000,14399.029269,18460.939642,0.779973,15,minor,drop,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-4000,8109.671642,11283.152640,0.718742,16,minor,drop,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-5000,10193.465621,33384.347712,0.305337,12,minor,drop,1987-2020,keep,Construction and Extraction Occupations (major group)
+49-1000,33287.488788,77749.603670,0.428137,19,minor,drop,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,35011.355796,71677.710238,0.488455,18,minor,drop,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,86103.720099,158984.630004,0.541585,19,minor,drop,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,122781.545892,356999.218366,0.343927,19,minor,drop,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,56627.382756,107569.157349,0.526428,19,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-2000,74509.835961,135247.332676,0.550915,15,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-3000,24142.791142,42447.073898,0.568774,11,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-4000,113225.142021,207122.743604,0.546657,17,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-5000,21628.244947,40737.798341,0.530913,14,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-6000,31828.675365,53024.571560,0.600263,13,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-7000,13253.932563,23635.006442,0.560776,14,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-8000,16405.289348,44313.774196,0.370207,16,minor,drop,1987-2020,keep,Production Occupations (major group)
+51-9000,110382.011190,198011.685428,0.557452,19,minor,drop,1987-2020,keep,Production Occupations (major group)
+53-1000,23808.634109,43098.363648,0.552425,19,minor,drop,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-2000,2405.948738,3628.378586,0.663092,14,minor,drop,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-3000,171830.023062,299417.660776,0.573881,19,minor,drop,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-4000,7680.666632,11465.937332,0.669868,4,minor,drop,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-5000,3702.538927,6310.262738,0.586749,10,minor,drop,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-6000,7619.333311,14125.283469,0.539411,15,minor,drop,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-7000,170174.438871,307958.519858,0.552589,19,minor,drop,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+11-1000,384930.681512,741165.706586,0.519358,18,minor,drop,1987-2020,drop,Management Occupations (major group)
+11-2000,98200.698868,186877.605684,0.525481,18,minor,drop,1987-2020,drop,Management Occupations (major group)
+11-3000,219040.825557,399948.763028,0.547672,18,minor,drop,1987-2020,drop,Management Occupations (major group)
+11-9000,127380.089723,301570.039739,0.422390,18,minor,drop,1987-2020,drop,Management Occupations (major group)
+13-1000,144053.351210,233395.702941,0.617207,18,minor,drop,1987-2020,drop,Business and Financial Operations Occupations (major group)
+13-2000,163463.983082,317695.897790,0.514530,18,minor,drop,1987-2020,drop,Business and Financial Operations Occupations (major group)
+15-1000,260625.759847,436534.852883,0.597033,18,minor,drop,1987-2020,drop,Computer and Mathematical Science Occupations (major group)
+15-2000,7905.074052,12170.509693,0.649527,14,minor,drop,1987-2020,drop,Computer and Mathematical Science Occupations (major group)
+17-1000,15735.881041,21541.736306,0.730483,15,minor,drop,1987-2020,drop,Architecture and Engineering Occupations (major group)
+17-2000,121020.068807,208196.962547,0.581277,18,minor,drop,1987-2020,drop,Architecture and Engineering Occupations (major group)
+17-3000,46352.305575,77703.856391,0.596525,18,minor,drop,1987-2020,drop,Architecture and Engineering Occupations (major group)
+19-1000,9243.463925,13015.836088,0.710171,14,minor,drop,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,16394.921366,27428.673228,0.597729,15,minor,drop,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,21397.189834,34032.543752,0.628727,17,minor,drop,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,9706.782593,17810.644617,0.544999,14,minor,drop,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,38632.490459,44768.688055,0.862936,11,minor,drop,1987-2020,drop,Community and Social Services Occupations (major group)
+21-2000,3223.890485,3921.620743,0.822081,5,minor,drop,1987-2020,drop,Community and Social Services Occupations (major group)
+23-1000,90347.954271,123781.418322,0.729899,17,minor,drop,1987-2020,drop,Legal Occupations (major group)
+23-2000,18347.856352,27629.859469,0.664059,16,minor,drop,1987-2020,drop,Legal Occupations (major group)
+25-1000,15965.624393,19287.630976,0.827765,11,minor,drop,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-2000,58003.479064,69343.392032,0.836467,8,minor,drop,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-3000,4685.005395,5961.151121,0.785923,12,minor,drop,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-4000,4197.340647,6236.100400,0.673071,11,minor,drop,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-9000,12524.223921,14971.083122,0.836561,12,minor,drop,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+27-1000,27786.755900,45290.277179,0.613526,18,minor,drop,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,20765.702763,34937.202217,0.594372,14,minor,drop,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,33763.795639,66584.008573,0.507086,18,minor,drop,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,10220.209333,23802.108699,0.429383,16,minor,drop,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,315408.580609,371222.813336,0.849648,17,minor,drop,1987-2020,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,105203.670588,124568.536991,0.844544,15,minor,drop,1987-2020,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2555.805401,4209.017456,0.607221,16,minor,drop,1987-2020,drop,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,55298.233585,66184.429084,0.835517,10,minor,drop,1987-2020,drop,Healthcare Support Occupations (major group)
+31-2000,5074.171563,5738.588188,0.884219,5,minor,drop,1987-2020,drop,Healthcare Support Occupations (major group)
+31-9000,35349.852629,41332.874739,0.855248,14,minor,drop,1987-2020,drop,Healthcare Support Occupations (major group)
+33-1000,177.928713,221.001782,0.805101,5,minor,drop,1987-2020,drop,Protective Service Occupations (major group)
+33-2000,305.328784,404.553954,0.754729,7,minor,drop,1987-2020,drop,Protective Service Occupations (major group)
+33-3000,857.560201,1075.547374,0.797324,4,minor,drop,1987-2020,drop,Protective Service Occupations (major group)
+33-9000,31418.124355,58568.884644,0.536430,18,minor,drop,1987-2020,drop,Protective Service Occupations (major group)
+35-1000,25866.638923,40492.670840,0.638798,15,minor,drop,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+35-2000,57537.574774,87176.741274,0.660011,17,minor,drop,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+35-3000,102722.008596,162222.601982,0.633216,17,minor,drop,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+35-9000,23235.100490,36399.999868,0.638327,15,minor,drop,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+37-1000,12244.101815,29486.165762,0.415249,18,minor,drop,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,70982.606398,159134.294922,0.446055,18,minor,drop,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,26329.655273,53357.170841,0.493460,18,minor,drop,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6989.683774,9944.280775,0.702885,13,minor,drop,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-2000,3201.217775,4095.074630,0.781724,10,minor,drop,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-3000,11523.442668,22764.363779,0.506205,13,minor,drop,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-4000,1800.990445,2226.529473,0.808878,2,minor,drop,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-5000,19665.324450,24406.849759,0.805730,10,minor,drop,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-6000,4283.746494,10564.157352,0.405498,11,minor,drop,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-9000,37356.164124,47086.922211,0.793345,15,minor,drop,1987-2020,drop,Personal Care and Service Occupations (major group)
+41-1000,91863.690636,195501.996052,0.469886,18,minor,drop,1987-2020,drop,Sales and Related Occupations (major group)
+41-2000,214645.084379,443551.568069,0.483924,18,minor,drop,1987-2020,drop,Sales and Related Occupations (major group)
+41-3000,87649.202335,154480.429016,0.567381,17,minor,drop,1987-2020,drop,Sales and Related Occupations (major group)
+41-4000,159479.235781,303113.368023,0.526137,18,minor,drop,1987-2020,drop,Sales and Related Occupations (major group)
+41-9000,44545.557455,213798.884185,0.208353,18,minor,drop,1987-2020,drop,Sales and Related Occupations (major group)
+43-1000,91827.591551,172305.331388,0.532935,18,minor,drop,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-2000,9551.159979,17209.942868,0.554979,18,minor,drop,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-3000,154879.751865,293959.080670,0.526875,18,minor,drop,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-4000,206896.039656,383610.473283,0.539339,18,minor,drop,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-5000,117133.985808,208869.679079,0.560799,18,minor,drop,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-6000,167829.308970,316044.284848,0.531031,18,minor,drop,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-9000,150325.136569,286968.611650,0.523838,18,minor,drop,1987-2020,drop,Office and Administrative Support Occupations (major group)
+45-1000,437.944214,758.562155,0.577335,12,minor,drop,1987-2020,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,3558.775209,6380.392824,0.557767,17,minor,drop,1987-2020,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,476.772049,846.012439,0.563552,6,minor,drop,1987-2020,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,39184.447131,61871.266915,0.633322,18,minor,drop,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-2000,252165.609737,351095.449479,0.718225,18,minor,drop,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-3000,14399.029269,18460.939642,0.779973,15,minor,drop,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-4000,8109.671642,11283.152640,0.718742,16,minor,drop,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-5000,10193.465621,33384.347712,0.305337,12,minor,drop,1987-2020,drop,Construction and Extraction Occupations (major group)
+49-1000,33163.456205,77572.161530,0.427517,18,minor,drop,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,35011.355796,71677.710238,0.488455,18,minor,drop,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,84899.637176,157262.058027,0.539861,18,minor,drop,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,121695.214073,355445.102189,0.342374,18,minor,drop,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,56173.278039,106919.511012,0.525379,18,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-2000,74509.835961,135247.332676,0.550915,15,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-3000,24072.579071,42346.627871,0.568465,10,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-4000,113176.323275,207052.903064,0.546606,16,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-5000,21628.244947,40737.798341,0.530913,14,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-6000,31828.675365,53024.571560,0.600263,13,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-7000,12554.729552,22634.720258,0.554667,13,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-8000,16405.289348,44313.774196,0.370207,16,minor,drop,1987-2020,drop,Production Occupations (major group)
+51-9000,108619.958438,195490.876741,0.555627,18,minor,drop,1987-2020,drop,Production Occupations (major group)
+53-1000,23365.851275,42464.914501,0.550239,18,minor,drop,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-2000,1753.904241,2695.557801,0.650665,13,minor,drop,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-3000,167183.436498,292770.211793,0.571040,18,minor,drop,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-4000,7680.666632,11465.937332,0.669868,4,minor,drop,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-5000,3702.538927,6310.262738,0.586749,10,minor,drop,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-6000,7619.333311,14125.283469,0.539411,15,minor,drop,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-7000,164182.755146,299386.762647,0.548397,18,minor,drop,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+11-1000,372443.704285,713209.343528,0.522208,19,minor,drop,1987-2018,keep,Management Occupations (major group)
+11-2000,94213.885529,178534.737643,0.527706,19,minor,drop,1987-2018,keep,Management Occupations (major group)
+11-3000,209846.471346,381962.360853,0.549390,19,minor,drop,1987-2018,keep,Management Occupations (major group)
+11-9000,122484.061841,288733.665670,0.424211,19,minor,drop,1987-2018,keep,Management Occupations (major group)
+13-1000,137285.404843,222000.864139,0.618400,19,minor,drop,1987-2018,keep,Business and Financial Operations Occupations (major group)
+13-2000,155218.688946,301056.567048,0.515580,19,minor,drop,1987-2018,keep,Business and Financial Operations Occupations (major group)
+15-1000,247295.137180,413529.807748,0.598010,19,minor,drop,1987-2018,keep,Computer and Mathematical Science Occupations (major group)
+15-2000,7471.469389,11485.092678,0.650536,14,minor,drop,1987-2018,keep,Computer and Mathematical Science Occupations (major group)
+17-1000,14810.189938,20300.511387,0.729548,15,minor,drop,1987-2018,keep,Architecture and Engineering Occupations (major group)
+17-2000,116343.267399,200043.435414,0.581590,19,minor,drop,1987-2018,keep,Architecture and Engineering Occupations (major group)
+17-3000,44415.642217,74416.171906,0.596855,18,minor,drop,1987-2018,keep,Architecture and Engineering Occupations (major group)
+19-1000,9253.724287,13051.310939,0.709026,15,minor,drop,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,15644.261491,26320.277101,0.594381,15,minor,drop,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,20287.322983,32253.430465,0.628997,17,minor,drop,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,9593.586611,17552.508914,0.546565,15,minor,drop,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,36518.807517,42372.315489,0.861855,11,minor,drop,1987-2018,keep,Community and Social Services Occupations (major group)
+21-2000,3085.253100,3776.146369,0.817037,5,minor,drop,1987-2018,keep,Community and Social Services Occupations (major group)
+23-1000,85037.841271,116612.972203,0.729231,17,minor,drop,1987-2018,keep,Legal Occupations (major group)
+23-2000,17275.502193,26040.406137,0.663411,16,minor,drop,1987-2018,keep,Legal Occupations (major group)
+25-1000,14990.100348,18186.129588,0.824260,11,minor,drop,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-2000,54498.719122,65400.137645,0.833312,8,minor,drop,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-3000,4446.962066,5678.880616,0.783070,12,minor,drop,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-4000,3969.137690,5901.572034,0.672556,11,minor,drop,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-9000,11843.593020,14214.528271,0.833203,13,minor,drop,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+27-1000,26446.799970,43021.038690,0.614741,18,minor,drop,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,19807.909529,33252.397260,0.595684,15,minor,drop,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,32071.035981,63052.843644,0.508637,19,minor,drop,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,9687.270752,22497.107036,0.430601,16,minor,drop,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,298421.371036,351366.304757,0.849317,18,minor,drop,1987-2018,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,99572.516156,117953.254923,0.844169,16,minor,drop,1987-2018,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2464.178522,4074.959880,0.604712,17,minor,drop,1987-2018,keep,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,52252.448249,62569.259358,0.835114,10,minor,drop,1987-2018,keep,Healthcare Support Occupations (major group)
+31-2000,4794.391512,5423.712148,0.883969,5,minor,drop,1987-2018,keep,Healthcare Support Occupations (major group)
+31-9000,33473.539744,39167.370758,0.854628,15,minor,drop,1987-2018,keep,Healthcare Support Occupations (major group)
+33-1000,168.029324,208.575155,0.805606,5,minor,drop,1987-2018,keep,Protective Service Occupations (major group)
+33-2000,289.887502,383.854509,0.755202,7,minor,drop,1987-2018,keep,Protective Service Occupations (major group)
+33-3000,809.638269,1015.939469,0.796936,4,minor,drop,1987-2018,keep,Protective Service Occupations (major group)
+33-9000,29909.548279,55724.812044,0.536737,19,minor,drop,1987-2018,keep,Protective Service Occupations (major group)
+35-1000,24699.334877,38653.080441,0.639000,15,minor,drop,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+35-2000,54911.146587,83187.259277,0.660091,17,minor,drop,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+35-3000,98126.413175,154890.764388,0.633520,17,minor,drop,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+35-9000,22170.994222,34729.833325,0.638385,15,minor,drop,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+37-1000,11667.453751,28071.215953,0.415638,19,minor,drop,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,67676.154791,151560.459865,0.446529,19,minor,drop,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,25756.818003,51762.829547,0.497593,19,minor,drop,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6727.100366,9591.358854,0.701371,14,minor,drop,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-2000,4163.993319,5515.098109,0.755017,11,minor,drop,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-3000,11004.534546,21699.484618,0.507133,13,minor,drop,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-4000,1728.880677,2152.666961,0.803134,2,minor,drop,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-5000,18875.974991,23589.319980,0.800192,10,minor,drop,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-6000,4074.645477,10061.018349,0.404993,11,minor,drop,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-9000,35475.361069,44806.093641,0.791753,15,minor,drop,1987-2018,keep,Personal Care and Service Occupations (major group)
+41-1000,88557.917916,186984.238979,0.473612,19,minor,drop,1987-2018,keep,Sales and Related Occupations (major group)
+41-2000,207482.852505,425377.607837,0.487762,19,minor,drop,1987-2018,keep,Sales and Related Occupations (major group)
+41-3000,82853.448080,145269.047085,0.570345,17,minor,drop,1987-2018,keep,Sales and Related Occupations (major group)
+41-4000,154570.335850,291101.294049,0.530985,19,minor,drop,1987-2018,keep,Sales and Related Occupations (major group)
+41-9000,42489.214865,203229.790111,0.209070,18,minor,drop,1987-2018,keep,Sales and Related Occupations (major group)
+43-1000,87951.737007,164455.052065,0.534807,19,minor,drop,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-2000,9101.074907,16351.148225,0.556602,19,minor,drop,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-3000,148880.734924,281283.250510,0.529291,19,minor,drop,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-4000,197205.313232,364662.168009,0.540789,19,minor,drop,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-5000,113430.414194,201320.989524,0.563431,19,minor,drop,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-6000,160309.514116,301459.006145,0.531779,19,minor,drop,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-9000,144018.011414,273928.261896,0.525751,19,minor,drop,1987-2018,keep,Office and Administrative Support Occupations (major group)
+45-1000,5651.729419,8242.965723,0.685643,13,minor,drop,1987-2018,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,41781.475261,61228.000642,0.682392,18,minor,drop,1987-2018,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,11321.563857,16421.702970,0.689427,7,minor,drop,1987-2018,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,37519.936808,59346.950358,0.632213,19,minor,drop,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-2000,241660.697970,335843.946258,0.719562,19,minor,drop,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-3000,13751.084485,17576.257652,0.782367,15,minor,drop,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-4000,7696.017464,10708.500352,0.718683,16,minor,drop,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-5000,9880.711800,32820.394051,0.301054,12,minor,drop,1987-2018,keep,Construction and Extraction Occupations (major group)
+49-1000,32006.740611,74521.244573,0.429498,19,minor,drop,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,33516.409561,68318.351581,0.490592,18,minor,drop,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,82792.238505,152666.745325,0.542307,19,minor,drop,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,118160.972332,341763.792308,0.345739,19,minor,drop,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,55195.075134,104261.397869,0.529391,19,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-2000,72798.251369,131191.975438,0.554899,15,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-3000,23541.724149,41116.914389,0.572556,11,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-4000,110645.332122,201059.210266,0.550312,17,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-5000,21025.362961,39311.273771,0.534843,14,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-6000,30899.083097,51331.972137,0.601946,13,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-7000,12959.722168,22957.987008,0.564497,14,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-8000,15895.142876,42898.924894,0.370525,16,minor,drop,1987-2018,keep,Production Occupations (major group)
+51-9000,107529.533404,191923.067690,0.560274,19,minor,drop,1987-2018,keep,Production Occupations (major group)
+53-1000,22844.569210,41337.390977,0.552637,19,minor,drop,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-2000,2306.117751,3494.249333,0.659975,14,minor,drop,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-3000,164367.364815,286595.036848,0.573518,19,minor,drop,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-4000,7294.783350,10953.095472,0.666002,4,minor,drop,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-5000,3519.266086,6035.459397,0.583098,10,minor,drop,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-6000,7308.280132,13545.218607,0.539547,15,minor,drop,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-7000,163920.139006,296067.970452,0.553657,19,minor,drop,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+11-1000,367872.229038,706639.815516,0.520594,18,minor,drop,1987-2018,drop,Management Occupations (major group)
+11-2000,93815.923339,177962.838286,0.527166,18,minor,drop,1987-2018,drop,Management Occupations (major group)
+11-3000,209083.140866,380865.401841,0.548969,18,minor,drop,1987-2018,drop,Management Occupations (major group)
+11-9000,121346.420795,287098.796331,0.422664,18,minor,drop,1987-2018,drop,Management Occupations (major group)
+13-1000,137057.008485,221672.642680,0.618286,18,minor,drop,1987-2018,drop,Business and Financial Operations Occupations (major group)
+13-2000,154911.609018,300615.271825,0.515315,18,minor,drop,1987-2018,drop,Business and Financial Operations Occupations (major group)
+15-1000,247191.389386,413380.714949,0.597975,18,minor,drop,1987-2018,drop,Computer and Mathematical Science Occupations (major group)
+15-2000,7471.469389,11485.092678,0.650536,14,minor,drop,1987-2018,drop,Computer and Mathematical Science Occupations (major group)
+17-1000,14810.189938,20300.511387,0.729548,15,minor,drop,1987-2018,drop,Architecture and Engineering Occupations (major group)
+17-2000,116263.211262,199928.389175,0.581524,18,minor,drop,1987-2018,drop,Architecture and Engineering Occupations (major group)
+17-3000,44415.642217,74416.171906,0.596855,18,minor,drop,1987-2018,drop,Architecture and Engineering Occupations (major group)
+19-1000,8798.916074,12397.719893,0.709721,14,minor,drop,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,15644.261491,26320.277101,0.594381,15,minor,drop,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,20287.322983,32253.430465,0.628997,17,minor,drop,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,9320.226089,17159.670824,0.543147,14,minor,drop,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,36518.807517,42372.315489,0.861855,11,minor,drop,1987-2018,drop,Community and Social Services Occupations (major group)
+21-2000,3085.253100,3776.146369,0.817037,5,minor,drop,1987-2018,drop,Community and Social Services Occupations (major group)
+23-1000,85037.841271,116612.972203,0.729231,17,minor,drop,1987-2018,drop,Legal Occupations (major group)
+23-2000,17275.502193,26040.406137,0.663411,16,minor,drop,1987-2018,drop,Legal Occupations (major group)
+25-1000,14990.100348,18186.129588,0.824260,11,minor,drop,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-2000,54498.719122,65400.137645,0.833312,8,minor,drop,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-3000,4446.962066,5678.880616,0.783070,12,minor,drop,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-4000,3969.137690,5901.572034,0.672556,11,minor,drop,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-9000,11802.004228,14154.762283,0.833783,12,minor,drop,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+27-1000,26446.799970,43021.038690,0.614741,18,minor,drop,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,19777.690170,33208.969939,0.595553,14,minor,drop,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,32057.152462,63032.892061,0.508578,18,minor,drop,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,9687.270752,22497.107036,0.430601,16,minor,drop,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,298292.369146,351180.920064,0.849398,17,minor,drop,1987-2018,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,99516.359849,117872.554402,0.844271,15,minor,drop,1987-2018,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2442.108783,4043.244128,0.603997,16,minor,drop,1987-2018,drop,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,52252.448249,62569.259358,0.835114,10,minor,drop,1987-2018,drop,Healthcare Support Occupations (major group)
+31-2000,4794.391512,5423.712148,0.883969,5,minor,drop,1987-2018,drop,Healthcare Support Occupations (major group)
+31-9000,33439.271312,39118.124636,0.854828,14,minor,drop,1987-2018,drop,Healthcare Support Occupations (major group)
+33-1000,168.029324,208.575155,0.805606,5,minor,drop,1987-2018,drop,Protective Service Occupations (major group)
+33-2000,289.887502,383.854509,0.755202,7,minor,drop,1987-2018,drop,Protective Service Occupations (major group)
+33-3000,809.638269,1015.939469,0.796936,4,minor,drop,1987-2018,drop,Protective Service Occupations (major group)
+33-9000,29805.376133,55575.109421,0.536308,18,minor,drop,1987-2018,drop,Protective Service Occupations (major group)
+35-1000,24699.334877,38653.080441,0.639000,15,minor,drop,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+35-2000,54911.146587,83187.259277,0.660091,17,minor,drop,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+35-3000,98126.413175,154890.764388,0.633520,17,minor,drop,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+35-9000,22170.994222,34729.833325,0.638385,15,minor,drop,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+37-1000,11616.165483,27997.511143,0.414900,18,minor,drop,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,67451.799500,151238.045701,0.445998,18,minor,drop,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,24990.295160,50661.282888,0.493282,18,minor,drop,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6671.726422,9511.782644,0.701417,13,minor,drop,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-2000,3056.593364,3923.687322,0.779010,10,minor,drop,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-3000,11004.534546,21699.484618,0.507133,13,minor,drop,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-4000,1728.880677,2152.666961,0.803134,2,minor,drop,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-5000,18875.974991,23589.319980,0.800192,10,minor,drop,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-6000,4074.645477,10061.018349,0.404993,11,minor,drop,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-9000,35475.361069,44806.093641,0.791753,15,minor,drop,1987-2018,drop,Personal Care and Service Occupations (major group)
+41-1000,88500.630385,186901.912810,0.473514,18,minor,drop,1987-2018,drop,Sales and Related Occupations (major group)
+41-2000,207441.668620,425318.423729,0.487733,18,minor,drop,1987-2018,drop,Sales and Related Occupations (major group)
+41-3000,82853.448080,145269.047085,0.570345,17,minor,drop,1987-2018,drop,Sales and Related Occupations (major group)
+41-4000,153869.421729,290094.031688,0.530412,18,minor,drop,1987-2018,drop,Sales and Related Occupations (major group)
+41-9000,42489.214865,203229.790111,0.209070,18,minor,drop,1987-2018,drop,Sales and Related Occupations (major group)
+43-1000,87420.682676,163691.890041,0.534056,18,minor,drop,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-2000,9080.689994,16321.853686,0.556352,18,minor,drop,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-3000,147431.428432,279200.496239,0.528049,18,minor,drop,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-4000,196785.400258,364058.723848,0.540532,18,minor,drop,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-5000,112870.725819,200516.678387,0.562899,18,minor,drop,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-6000,159324.802242,300043.906665,0.531005,18,minor,drop,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-9000,142899.756738,272321.252121,0.524747,18,minor,drop,1987-2018,drop,Office and Administrative Support Occupations (major group)
+45-1000,423.028870,728.959225,0.580319,12,minor,drop,1987-2018,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,3428.652707,6112.326062,0.560941,17,minor,drop,1987-2018,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,465.019018,820.092643,0.567032,6,minor,drop,1987-2018,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,37469.369137,59274.281097,0.632135,18,minor,drop,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-2000,241140.990196,335097.090026,0.719615,18,minor,drop,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-3000,13751.084485,17576.257652,0.782367,15,minor,drop,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-4000,7696.017464,10708.500352,0.718683,16,minor,drop,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-5000,9880.711800,32820.394051,0.301054,12,minor,drop,1987-2018,drop,Construction and Extraction Occupations (major group)
+49-1000,31885.570361,74347.114493,0.428874,18,minor,drop,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,33516.409561,68318.351581,0.490592,18,minor,drop,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,81615.942530,150976.326163,0.540588,18,minor,drop,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,117099.710086,340238.684619,0.344169,18,minor,drop,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,54751.449915,103623.877561,0.528367,18,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-2000,72798.251369,131191.975438,0.554899,15,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-3000,23473.132381,41018.343246,0.572259,10,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-4000,110597.639981,200990.673340,0.550263,16,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-5000,21025.362961,39311.273771,0.534843,14,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-6000,30899.083097,51331.972137,0.601946,13,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-7000,12276.654854,21976.371750,0.558630,13,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-8000,15895.142876,42898.924894,0.370525,16,minor,drop,1987-2018,drop,Production Occupations (major group)
+51-9000,105808.144021,189449.311373,0.558504,18,minor,drop,1987-2018,drop,Production Occupations (major group)
+53-1000,22412.004596,40715.765529,0.550450,18,minor,drop,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-2000,1669.120662,2578.840194,0.647237,13,minor,drop,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-3000,159828.008789,280071.666391,0.570668,18,minor,drop,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-4000,7294.783350,10953.095472,0.666002,4,minor,drop,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-5000,3519.266086,6035.459397,0.583098,10,minor,drop,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-6000,7308.280132,13545.218607,0.539547,15,minor,drop,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-7000,158066.726991,287656.210107,0.549499,18,minor,drop,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+11-1000,355538.055131,679341.881596,0.523357,19,minor,drop,1987-2016,keep,Management Occupations (major group)
+11-2000,89929.719033,169501.183445,0.530555,19,minor,drop,1987-2016,keep,Management Occupations (major group)
+11-3000,200125.801796,362956.004224,0.551378,19,minor,drop,1987-2016,keep,Management Occupations (major group)
+11-9000,116420.819150,273587.967442,0.425533,19,minor,drop,1987-2016,keep,Management Occupations (major group)
+13-1000,130482.640000,210092.014617,0.621074,19,minor,drop,1987-2016,keep,Business and Financial Operations Occupations (major group)
+13-2000,146809.504748,284015.882585,0.516906,19,minor,drop,1987-2016,keep,Business and Financial Operations Occupations (major group)
+15-1000,234556.131529,387374.833565,0.605502,19,minor,drop,1987-2016,keep,Computer and Mathematical Science Occupations (major group)
+15-2000,7053.678858,10740.023509,0.656766,14,minor,drop,1987-2016,keep,Computer and Mathematical Science Occupations (major group)
+17-1000,13947.373489,18797.541354,0.741979,15,minor,drop,1987-2016,keep,Architecture and Engineering Occupations (major group)
+17-2000,111841.090071,192004.818560,0.582491,19,minor,drop,1987-2016,keep,Architecture and Engineering Occupations (major group)
+17-3000,42589.959656,70953.455676,0.600252,18,minor,drop,1987-2016,keep,Architecture and Engineering Occupations (major group)
+19-1000,8809.686528,12316.149959,0.715295,15,minor,drop,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,14927.224236,25330.613913,0.589296,15,minor,drop,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,19220.099591,30173.390899,0.636988,17,minor,drop,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,9210.109082,16962.467981,0.542970,15,minor,drop,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,34452.463602,38999.546082,0.883407,11,minor,drop,1987-2016,keep,Community and Social Services Occupations (major group)
+21-2000,2943.341863,3631.845247,0.810426,5,minor,drop,1987-2016,keep,Community and Social Services Occupations (major group)
+23-1000,80059.579383,107958.666444,0.741576,17,minor,drop,1987-2016,keep,Legal Occupations (major group)
+23-2000,16262.766210,24205.571880,0.671860,16,minor,drop,1987-2016,keep,Legal Occupations (major group)
+25-1000,13948.282960,15285.761452,0.912502,11,minor,drop,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-2000,50790.998407,55526.392010,0.914718,8,minor,drop,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-3000,4194.343903,5172.054499,0.810963,12,minor,drop,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-4000,3731.690227,5297.225832,0.704461,11,minor,drop,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-9000,11092.401497,12455.647313,0.890552,13,minor,drop,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+27-1000,25180.284094,40468.657049,0.622217,18,minor,drop,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,18732.018068,30609.513613,0.611967,15,minor,drop,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,30464.974393,58826.030321,0.517883,19,minor,drop,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,9194.225997,20931.776223,0.439247,16,minor,drop,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,281929.249141,325348.037138,0.866547,18,minor,drop,1987-2016,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,94096.770758,109355.261944,0.860469,16,minor,drop,1987-2016,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2347.125084,3896.974328,0.602294,17,minor,drop,1987-2016,keep,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,49317.013274,57877.746149,0.852089,10,minor,drop,1987-2016,keep,Healthcare Support Occupations (major group)
+31-2000,4525.012475,5001.854007,0.904667,5,minor,drop,1987-2016,keep,Healthcare Support Occupations (major group)
+31-9000,31627.257090,36294.688348,0.871402,15,minor,drop,1987-2016,keep,Healthcare Support Occupations (major group)
+33-1000,158.218207,194.016864,0.815487,5,minor,drop,1987-2016,keep,Protective Service Occupations (major group)
+33-2000,274.727283,364.251361,0.754224,7,minor,drop,1987-2016,keep,Protective Service Occupations (major group)
+33-3000,763.168673,943.465196,0.808900,4,minor,drop,1987-2016,keep,Protective Service Occupations (major group)
+33-9000,28276.279547,52667.781490,0.536880,19,minor,drop,1987-2016,keep,Protective Service Occupations (major group)
+35-1000,23271.626030,35981.759779,0.646762,15,minor,drop,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+35-2000,51783.171782,77441.758495,0.668672,17,minor,drop,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+35-3000,92457.326981,144237.590867,0.641007,17,minor,drop,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+35-9000,20856.318655,32256.662236,0.646574,15,minor,drop,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+37-1000,11019.381663,26493.824469,0.415923,19,minor,drop,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,64022.878104,143041.463351,0.447583,19,minor,drop,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,24339.383549,48903.039318,0.497707,19,minor,drop,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6376.598815,9000.553976,0.708467,14,minor,drop,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-2000,3960.263057,5301.838227,0.746960,11,minor,drop,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-3000,10399.762298,20154.356672,0.516006,13,minor,drop,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-4000,1653.720864,2089.709205,0.791364,2,minor,drop,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-5000,18052.932647,22878.986993,0.789062,10,minor,drop,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-6000,3868.857168,9478.995898,0.408151,11,minor,drop,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-9000,33533.778798,41544.820187,0.807171,15,minor,drop,1987-2016,keep,Personal Care and Service Occupations (major group)
+41-1000,85255.506756,179409.736350,0.475200,19,minor,drop,1987-2016,keep,Sales and Related Occupations (major group)
+41-2000,200384.648817,411341.897355,0.487149,19,minor,drop,1987-2016,keep,Sales and Related Occupations (major group)
+41-3000,78077.294759,136230.494900,0.573126,17,minor,drop,1987-2016,keep,Sales and Related Occupations (major group)
+41-4000,148982.566427,276939.526486,0.537961,19,minor,drop,1987-2016,keep,Sales and Related Occupations (major group)
+41-9000,40480.950186,193260.212767,0.209463,18,minor,drop,1987-2016,keep,Sales and Related Occupations (major group)
+43-1000,83626.715447,155639.681428,0.537310,19,minor,drop,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-2000,8644.928481,15363.215126,0.562703,19,minor,drop,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-3000,141499.772502,266525.308272,0.530906,19,minor,drop,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-4000,187313.041056,344210.292407,0.544182,19,minor,drop,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-5000,109378.410910,193410.306066,0.565525,19,minor,drop,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-6000,152000.514377,284341.271051,0.534571,19,minor,drop,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-9000,136716.729065,258865.640946,0.528138,19,minor,drop,1987-2016,keep,Office and Administrative Support Occupations (major group)
+45-1000,5384.445040,8191.603786,0.657313,13,minor,drop,1987-2016,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,39799.860543,60804.637048,0.654553,18,minor,drop,1987-2016,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,10786.132771,16358.522798,0.659359,7,minor,drop,1987-2016,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,35913.188482,58001.237212,0.619180,19,minor,drop,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-2000,231433.840934,325989.392311,0.709943,19,minor,drop,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-3000,13156.006585,17053.161789,0.771470,15,minor,drop,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-4000,7309.177973,10180.981530,0.717925,16,minor,drop,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-5000,9525.554068,33650.981314,0.283069,12,minor,drop,1987-2016,keep,Construction and Extraction Occupations (major group)
+49-1000,30761.274248,71419.363468,0.430713,19,minor,drop,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,32109.874354,64609.342978,0.496985,18,minor,drop,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,79544.981307,147051.495895,0.540933,19,minor,drop,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,113646.228666,327272.746969,0.347252,19,minor,drop,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,53801.409208,101677.213633,0.529139,19,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-2000,71151.471144,128154.835355,0.555199,15,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-3000,22946.809839,40148.440635,0.571549,11,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-4000,108169.100455,196685.325746,0.549960,17,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-5000,20458.427822,38042.351924,0.537780,14,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-6000,29968.792007,49956.924109,0.599893,13,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-7000,12659.928987,22491.807968,0.562868,14,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-8000,15400.461704,41586.001273,0.370328,16,minor,drop,1987-2016,keep,Production Occupations (major group)
+51-9000,104725.597785,187437.497839,0.558723,19,minor,drop,1987-2016,keep,Production Occupations (major group)
+53-1000,21951.087840,39529.113668,0.555314,19,minor,drop,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-2000,2201.791498,3357.086888,0.655864,14,minor,drop,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-3000,157569.740783,272435.884971,0.578374,19,minor,drop,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-4000,6978.556118,10294.201177,0.677911,4,minor,drop,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-5000,3365.196861,5708.638665,0.589492,10,minor,drop,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-6000,6995.406880,12991.400270,0.538464,15,minor,drop,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-7000,157859.091872,285486.171840,0.552948,19,minor,drop,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+11-1000,351187.282374,672790.712684,0.521986,18,minor,drop,1987-2016,drop,Management Occupations (major group)
+11-2000,89550.969732,168930.882309,0.530104,18,minor,drop,1987-2016,drop,Management Occupations (major group)
+11-3000,199399.323520,361862.110757,0.551037,18,minor,drop,1987-2016,drop,Management Occupations (major group)
+11-9000,115338.101340,271957.666883,0.424103,18,minor,drop,1987-2016,drop,Management Occupations (major group)
+13-1000,130265.270201,209764.710401,0.621007,18,minor,drop,1987-2016,drop,Business and Financial Operations Occupations (major group)
+13-2000,146517.250079,283575.820599,0.516678,18,minor,drop,1987-2016,drop,Business and Financial Operations Occupations (major group)
+15-1000,234457.392489,387226.157418,0.605479,18,minor,drop,1987-2016,drop,Computer and Mathematical Science Occupations (major group)
+15-2000,7053.678858,10740.023509,0.656766,14,minor,drop,1987-2016,drop,Computer and Mathematical Science Occupations (major group)
+17-1000,13947.373489,18797.541354,0.741979,15,minor,drop,1987-2016,drop,Architecture and Engineering Occupations (major group)
+17-2000,111764.898899,191890.093828,0.582442,18,minor,drop,1987-2016,drop,Architecture and Engineering Occupations (major group)
+17-3000,42589.959656,70953.455676,0.600252,18,minor,drop,1987-2016,drop,Architecture and Engineering Occupations (major group)
+19-1000,8376.835627,11664.385428,0.718155,14,minor,drop,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,14927.224236,25330.613913,0.589296,15,minor,drop,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,19220.099591,30173.390899,0.636988,17,minor,drop,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,8949.945908,16570.727710,0.540106,14,minor,drop,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,34452.463602,38999.546082,0.883407,11,minor,drop,1987-2016,drop,Community and Social Services Occupations (major group)
+21-2000,2943.341863,3631.845247,0.810426,5,minor,drop,1987-2016,drop,Community and Social Services Occupations (major group)
+23-1000,80059.579383,107958.666444,0.741576,17,minor,drop,1987-2016,drop,Legal Occupations (major group)
+23-2000,16262.766210,24205.571880,0.671860,16,minor,drop,1987-2016,drop,Legal Occupations (major group)
+25-1000,13948.282960,15285.761452,0.912502,11,minor,drop,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-2000,50790.998407,55526.392010,0.914718,8,minor,drop,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-3000,4194.343903,5172.054499,0.810963,12,minor,drop,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-4000,3731.690227,5297.225832,0.704461,11,minor,drop,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-9000,11052.820536,12396.048346,0.891641,12,minor,drop,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+27-1000,25180.284094,40468.657049,0.622217,18,minor,drop,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,18703.257644,30566.207653,0.611893,14,minor,drop,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,30451.761144,58806.134494,0.517833,18,minor,drop,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,9194.225997,20931.776223,0.439247,16,minor,drop,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,281806.475227,325163.170519,0.866662,17,minor,drop,1987-2016,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,94043.325575,109274.786947,0.860613,15,minor,drop,1987-2016,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2326.120831,3865.347209,0.601788,16,minor,drop,1987-2016,drop,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,49317.013274,57877.746149,0.852089,10,minor,drop,1987-2016,drop,Healthcare Support Occupations (major group)
+31-2000,4525.012475,5001.854007,0.904667,5,minor,drop,1987-2016,drop,Healthcare Support Occupations (major group)
+31-9000,31594.643075,36245.579849,0.871683,14,minor,drop,1987-2016,drop,Healthcare Support Occupations (major group)
+33-1000,158.218207,194.016864,0.815487,5,minor,drop,1987-2016,drop,Protective Service Occupations (major group)
+33-2000,274.727283,364.251361,0.754224,7,minor,drop,1987-2016,drop,Protective Service Occupations (major group)
+33-3000,763.168673,943.465196,0.808900,4,minor,drop,1987-2016,drop,Protective Service Occupations (major group)
+33-9000,28177.136643,52518.497225,0.536518,18,minor,drop,1987-2016,drop,Protective Service Occupations (major group)
+35-1000,23271.626030,35981.759779,0.646762,15,minor,drop,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+35-2000,51783.171782,77441.758495,0.668672,17,minor,drop,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+35-3000,92457.326981,144237.590867,0.641007,17,minor,drop,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+35-9000,20856.318655,32256.662236,0.646574,15,minor,drop,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+37-1000,10970.569499,26420.325633,0.415232,18,minor,drop,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,63809.354277,142719.950201,0.447095,18,minor,drop,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,23609.867031,47804.571024,0.493883,18,minor,drop,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6323.898224,8921.200148,0.708862,13,minor,drop,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-2000,2906.326354,3714.874771,0.782348,10,minor,drop,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-3000,10399.762298,20154.356672,0.516006,13,minor,drop,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-4000,1653.720864,2089.709205,0.791364,2,minor,drop,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-5000,18052.932647,22878.986993,0.789062,10,minor,drop,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-6000,3868.857168,9478.995898,0.408151,11,minor,drop,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-9000,33533.778798,41544.820187,0.807171,15,minor,drop,1987-2016,drop,Personal Care and Service Occupations (major group)
+41-1000,85200.984962,179327.640248,0.475114,18,minor,drop,1987-2016,drop,Sales and Related Occupations (major group)
+41-2000,200345.453215,411282.878642,0.487123,18,minor,drop,1987-2016,drop,Sales and Related Occupations (major group)
+41-3000,78077.294759,136230.494900,0.573126,17,minor,drop,1987-2016,drop,Sales and Related Occupations (major group)
+41-4000,148315.491162,275935.079004,0.537501,18,minor,drop,1987-2016,drop,Sales and Related Occupations (major group)
+41-9000,40480.950186,193260.212767,0.209463,18,minor,drop,1987-2016,drop,Sales and Related Occupations (major group)
+43-1000,83121.299451,154878.652124,0.536687,18,minor,drop,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-2000,8625.527714,15334.002453,0.562510,18,minor,drop,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-3000,140120.435885,264448.374433,0.529859,18,minor,drop,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-4000,186913.400715,343608.534621,0.543972,18,minor,drop,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-5000,108845.743269,192608.242644,0.565115,18,minor,drop,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-6000,151063.342596,282930.126186,0.533925,18,minor,drop,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-9000,135652.461687,257263.122094,0.527291,18,minor,drop,1987-2016,drop,Office and Administrative Support Occupations (major group)
+45-1000,408.176622,698.595812,0.584282,12,minor,drop,1987-2016,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,3298.642345,5842.987870,0.564547,17,minor,drop,1987-2016,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,453.722125,800.512488,0.566790,6,minor,drop,1987-2016,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,35865.062126,57928.771031,0.619123,18,minor,drop,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-2000,230939.223704,325244.623232,0.710048,18,minor,drop,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-3000,13156.006585,17053.161789,0.771470,15,minor,drop,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-4000,7309.177973,10180.981530,0.717925,16,minor,drop,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-5000,9525.554068,33650.981314,0.283069,12,minor,drop,1987-2016,drop,Construction and Extraction Occupations (major group)
+49-1000,30645.953877,71245.720010,0.430144,18,minor,drop,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,32109.874354,64609.342978,0.496985,18,minor,drop,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,78425.474758,145365.800752,0.539504,18,minor,drop,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,112636.202227,325751.901322,0.345773,18,minor,drop,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,53379.201405,101041.474929,0.528290,18,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-2000,71151.471144,128154.835355,0.555199,15,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-3000,22881.529557,40050.144957,0.571322,10,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-4000,108123.710803,196616.980352,0.549921,16,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-5000,20458.427822,38042.351924,0.537780,14,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-6000,29968.792007,49956.924109,0.599893,13,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-7000,12009.838918,21512.935917,0.558261,13,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-8000,15400.461704,41586.001273,0.370328,16,minor,drop,1987-2016,drop,Production Occupations (major group)
+51-9000,103087.313943,184970.654643,0.557317,18,minor,drop,1987-2016,drop,Production Occupations (major group)
+53-1000,21539.406657,38909.225404,0.553581,18,minor,drop,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-2000,1595.547467,2444.235937,0.652780,13,minor,drop,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-3000,153249.536590,265930.744623,0.576276,18,minor,drop,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-4000,6978.556118,10294.201177,0.677911,4,minor,drop,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-5000,3365.196861,5708.638665,0.589492,10,minor,drop,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-6000,6995.406880,12991.400270,0.538464,15,minor,drop,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-7000,152288.271918,277097.918869,0.549583,18,minor,drop,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+11-1000,371623.407436,712431.126961,0.521627,19,minor,fill,1987-2020,keep,Management Occupations (major group)
+11-2000,94326.326394,178836.623034,0.527444,19,minor,fill,1987-2020,keep,Management Occupations (major group)
+11-3000,210978.206561,384745.662112,0.548358,19,minor,fill,1987-2020,keep,Management Occupations (major group)
+11-9000,131840.932100,304512.374656,0.432958,19,minor,fill,1987-2020,keep,Management Occupations (major group)
+13-1000,155845.769881,260640.682525,0.597933,19,minor,fill,1987-2020,keep,Business and Financial Operations Occupations (major group)
+13-2000,169555.290217,330004.237390,0.513797,19,minor,fill,1987-2020,keep,Business and Financial Operations Occupations (major group)
+15-1000,248458.332681,416764.828355,0.596160,19,minor,fill,1987-2020,keep,Computer and Mathematical Science Occupations (major group)
+15-2000,12221.052587,19453.338020,0.628224,14,minor,fill,1987-2020,keep,Computer and Mathematical Science Occupations (major group)
+17-1000,15796.821280,22822.521986,0.692159,17,minor,fill,1987-2020,keep,Architecture and Engineering Occupations (major group)
+17-2000,127912.636440,216994.474058,0.589474,19,minor,fill,1987-2020,keep,Architecture and Engineering Occupations (major group)
+17-3000,47787.272790,82007.770827,0.582716,18,minor,fill,1987-2020,keep,Architecture and Engineering Occupations (major group)
+19-1000,11533.435911,16240.746261,0.710154,16,minor,fill,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,16477.668796,27482.629691,0.599567,15,minor,fill,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,21804.271379,34392.369888,0.633986,18,minor,fill,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,11726.944928,21050.659300,0.557082,16,minor,fill,1987-2020,keep,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,38400.341270,44777.149418,0.857588,14,minor,fill,1987-2020,keep,Community and Social Services Occupations (major group)
+21-2000,4287.034701,5119.677137,0.837364,5,minor,fill,1987-2020,keep,Community and Social Services Occupations (major group)
+23-1000,85712.897949,117446.825297,0.729802,17,minor,fill,1987-2020,keep,Legal Occupations (major group)
+23-2000,17395.011236,26267.277962,0.662231,16,minor,fill,1987-2020,keep,Legal Occupations (major group)
+25-1000,15720.063748,19036.476630,0.825786,12,minor,fill,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-2000,56920.341225,68126.327215,0.835512,9,minor,fill,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-3000,4725.998687,6016.833115,0.785463,12,minor,fill,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-4000,4272.009997,6289.603824,0.679218,11,minor,fill,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+25-9000,15544.869988,18698.647526,0.831337,15,minor,fill,1987-2020,keep,"Education, Training, and Library Occupations (major group)"
+27-1000,29831.061750,50815.370554,0.587048,18,minor,fill,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,20729.789437,34619.839478,0.598784,16,minor,fill,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,32768.227723,64688.267884,0.506556,19,minor,fill,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,12010.598067,27338.071748,0.439336,16,minor,fill,1987-2020,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,305636.545820,360297.335862,0.848290,18,minor,fill,1987-2020,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,125662.413050,147725.016034,0.850651,18,minor,fill,1987-2020,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2572.241166,4609.682393,0.558008,18,minor,fill,1987-2020,keep,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,52866.830677,63372.120382,0.834229,11,minor,fill,1987-2020,keep,Healthcare Support Occupations (major group)
+31-2000,5743.017703,6565.248247,0.874760,6,minor,fill,1987-2020,keep,Healthcare Support Occupations (major group)
+31-9000,34373.639938,40648.144137,0.845639,15,minor,fill,1987-2020,keep,Healthcare Support Occupations (major group)
+33-1000,165.902568,206.078863,0.805044,6,minor,fill,1987-2020,keep,Protective Service Occupations (major group)
+33-2000,398.909598,535.507088,0.744919,9,minor,fill,1987-2020,keep,Protective Service Occupations (major group)
+33-3000,807.656208,1010.333363,0.799396,5,minor,fill,1987-2020,keep,Protective Service Occupations (major group)
+33-9000,31068.941882,57246.650907,0.542721,19,minor,fill,1987-2020,keep,Protective Service Occupations (major group)
+35-1000,25468.763877,39832.683896,0.639394,16,minor,fill,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+35-2000,56659.901854,85987.429469,0.658932,17,minor,fill,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+35-3000,101478.908177,160306.691163,0.633030,17,minor,fill,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+35-9000,22865.921768,35790.615547,0.638880,15,minor,fill,1987-2020,keep,Food Preparation and Serving Related Occupations (major group)
+37-1000,11905.097645,28501.814186,0.417696,19,minor,fill,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,67664.283401,151518.858572,0.446573,19,minor,fill,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,25791.109933,53062.238496,0.486054,19,minor,fill,1987-2020,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6800.012254,9656.636783,0.704180,14,minor,fill,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-2000,4372.914328,6509.179085,0.671807,13,minor,fill,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-3000,11986.927923,24527.028025,0.488723,13,minor,fill,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-4000,1656.541883,2047.940090,0.808882,2,minor,fill,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-5000,18350.235691,22781.708334,0.805481,12,minor,fill,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-6000,12754.461368,23848.420944,0.534814,12,minor,fill,1987-2020,keep,Personal Care and Service Occupations (major group)
+39-9000,35685.395730,44978.901855,0.793381,15,minor,fill,1987-2020,keep,Personal Care and Service Occupations (major group)
+41-1000,90427.879541,191258.152953,0.472805,19,minor,fill,1987-2020,keep,Sales and Related Occupations (major group)
+41-2000,222217.060718,455031.758177,0.488355,19,minor,fill,1987-2020,keep,Sales and Related Occupations (major group)
+41-3000,91581.424666,165954.143682,0.551848,17,minor,fill,1987-2020,keep,Sales and Related Occupations (major group)
+41-4000,155932.260945,295590.312804,0.527528,19,minor,fill,1987-2020,keep,Sales and Related Occupations (major group)
+41-9000,48471.860950,216833.630775,0.223544,18,minor,fill,1987-2020,keep,Sales and Related Occupations (major group)
+43-1000,88037.267679,164858.966482,0.534016,19,minor,fill,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-2000,9291.881193,17343.298354,0.535762,19,minor,fill,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-3000,150149.532804,284316.512706,0.528107,19,minor,fill,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-4000,201410.644539,374237.684163,0.538189,19,minor,fill,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-5000,114370.592218,204158.223063,0.560206,19,minor,fill,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-6000,161642.388210,303203.154493,0.533116,19,minor,fill,1987-2020,keep,Office and Administrative Support Occupations (major group)
+43-9000,146260.168532,281179.872761,0.520166,19,minor,fill,1987-2020,keep,Office and Administrative Support Occupations (major group)
+45-1000,5663.868465,8255.618688,0.686062,14,minor,fill,1987-2020,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,43267.009671,63178.579758,0.684837,18,minor,fill,1987-2020,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,11271.757430,16287.241597,0.692061,10,minor,fill,1987-2020,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,38472.866254,60279.957520,0.638236,19,minor,fill,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-2000,251639.775718,352138.751055,0.714604,19,minor,fill,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-3000,14711.212550,19270.154612,0.763420,15,minor,fill,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-4000,8810.550844,13772.162115,0.639736,16,minor,fill,1987-2020,keep,Construction and Extraction Occupations (major group)
+47-5000,10329.223463,33311.673920,0.310078,13,minor,fill,1987-2020,keep,Construction and Extraction Occupations (major group)
+49-1000,31481.088146,73684.336161,0.427243,19,minor,fill,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,40889.881695,84633.749152,0.483139,18,minor,fill,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,82843.043169,153628.571829,0.539242,19,minor,fill,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,123378.791264,352647.271497,0.349865,19,minor,fill,1987-2020,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,53751.265916,102209.922467,0.525891,19,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-2000,74957.548872,135935.705005,0.551419,15,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-3000,23661.185729,41495.943276,0.570205,12,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-4000,121367.815707,221284.166149,0.548470,17,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-5000,22852.765149,42568.343633,0.536849,14,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-6000,37302.723697,62550.162648,0.596365,14,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-7000,14851.910806,26204.994710,0.566759,14,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-8000,18646.838893,47241.961553,0.394709,17,minor,fill,1987-2020,keep,Production Occupations (major group)
+51-9000,123159.529084,221114.860992,0.556993,19,minor,fill,1987-2020,keep,Production Occupations (major group)
+53-1000,22200.902933,41240.932087,0.538322,19,minor,fill,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-2000,19461.270560,30602.807637,0.635931,16,minor,fill,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-3000,157936.146991,279706.565109,0.564649,19,minor,fill,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-4000,6680.802794,9977.050417,0.669617,4,minor,fill,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-5000,3723.218753,7859.176067,0.473742,11,minor,fill,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-6000,9394.763476,16728.628755,0.561598,16,minor,fill,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+53-7000,162961.825675,299755.118723,0.543650,19,minor,fill,1987-2020,keep,Transportation and Material Moving Occupations (major group)
+11-1000,367091.953979,705948.388446,0.519998,18,minor,fill,1987-2020,drop,Management Occupations (major group)
+11-2000,93931.848235,178272.278992,0.526901,18,minor,fill,1987-2020,drop,Management Occupations (major group)
+11-3000,210221.558794,383663.194936,0.547933,18,minor,fill,1987-2020,drop,Management Occupations (major group)
+11-9000,130713.250735,302899.103442,0.431541,18,minor,fill,1987-2020,drop,Management Occupations (major group)
+13-1000,155526.270554,260183.603883,0.597756,18,minor,fill,1987-2020,drop,Business and Financial Operations Occupations (major group)
+13-2000,169250.898675,329568.772082,0.513553,18,minor,fill,1987-2020,drop,Business and Financial Operations Occupations (major group)
+15-1000,248355.493165,416617.705209,0.596123,18,minor,fill,1987-2020,drop,Computer and Mathematical Science Occupations (major group)
+15-2000,12221.052587,19453.338020,0.628224,14,minor,fill,1987-2020,drop,Computer and Mathematical Science Occupations (major group)
+17-1000,15796.821280,22822.521986,0.692159,17,minor,fill,1987-2020,drop,Architecture and Engineering Occupations (major group)
+17-2000,127833.281169,216880.947685,0.589417,18,minor,fill,1987-2020,drop,Architecture and Engineering Occupations (major group)
+17-3000,47787.272790,82007.770827,0.582716,18,minor,fill,1987-2020,drop,Architecture and Engineering Occupations (major group)
+19-1000,11082.609398,15595.789752,0.710615,15,minor,fill,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,16477.668796,27482.629691,0.599567,15,minor,fill,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,21804.271379,34392.369888,0.633986,18,minor,fill,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,11455.977589,20663.010961,0.554420,15,minor,fill,1987-2020,drop,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,38400.341270,44777.149418,0.857588,14,minor,fill,1987-2020,drop,Community and Social Services Occupations (major group)
+21-2000,4287.034701,5119.677137,0.837364,5,minor,fill,1987-2020,drop,Community and Social Services Occupations (major group)
+23-1000,85712.897949,117446.825297,0.729802,17,minor,fill,1987-2020,drop,Legal Occupations (major group)
+23-2000,17395.011236,26267.277962,0.662231,16,minor,fill,1987-2020,drop,Legal Occupations (major group)
+25-1000,15720.063748,19036.476630,0.825786,12,minor,fill,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-2000,56920.341225,68126.327215,0.835512,9,minor,fill,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-3000,4725.998687,6016.833115,0.785463,12,minor,fill,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-4000,4272.009997,6289.603824,0.679218,11,minor,fill,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+25-9000,15503.645293,18639.671101,0.831755,14,minor,fill,1987-2020,drop,"Education, Training, and Library Occupations (major group)"
+27-1000,29831.061750,50815.370554,0.587048,18,minor,fill,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,20699.834639,34576.985872,0.598659,15,minor,fill,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,32754.465749,64668.579880,0.506497,18,minor,fill,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,12010.598067,27338.071748,0.439336,16,minor,fill,1987-2020,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,305508.673300,360114.400272,0.848366,17,minor,fill,1987-2020,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,125606.748373,147645.381641,0.850733,17,minor,fill,1987-2020,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2550.364640,4578.385635,0.557045,17,minor,fill,1987-2020,drop,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,52866.830677,63372.120382,0.834229,11,minor,fill,1987-2020,drop,Healthcare Support Occupations (major group)
+31-2000,5743.017703,6565.248247,0.874760,6,minor,fill,1987-2020,drop,Healthcare Support Occupations (major group)
+31-9000,34339.671514,40599.548601,0.845814,14,minor,fill,1987-2020,drop,Healthcare Support Occupations (major group)
+33-1000,165.902568,206.078863,0.805044,6,minor,fill,1987-2020,drop,Protective Service Occupations (major group)
+33-2000,398.909598,535.507088,0.744919,9,minor,fill,1987-2020,drop,Protective Service Occupations (major group)
+33-3000,807.656208,1010.333363,0.799396,5,minor,fill,1987-2020,drop,Protective Service Occupations (major group)
+33-9000,30965.681729,57098.925994,0.542316,18,minor,fill,1987-2020,drop,Protective Service Occupations (major group)
+35-1000,25468.763877,39832.683896,0.639394,16,minor,fill,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+35-2000,56659.901854,85987.429469,0.658932,17,minor,fill,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+35-3000,101478.908177,160306.691163,0.633030,17,minor,fill,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+35-9000,22865.921768,35790.615547,0.638880,15,minor,fill,1987-2020,drop,Food Preparation and Serving Related Occupations (major group)
+37-1000,11814.694699,28372.482910,0.416414,18,minor,fill,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,67441.892268,151200.703796,0.446042,18,minor,fill,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,24883.439869,51763.717451,0.480712,18,minor,fill,1987-2020,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6745.123091,9578.111848,0.704223,13,minor,fill,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-2000,3275.209302,4938.792296,0.663160,12,minor,fill,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-3000,11986.927923,24527.028025,0.488723,13,minor,fill,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-4000,1656.541883,2047.940090,0.808882,2,minor,fill,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-5000,18350.235691,22781.708334,0.805481,12,minor,fill,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-6000,12754.461368,23848.420944,0.534814,12,minor,fill,1987-2020,drop,Personal Care and Service Occupations (major group)
+39-9000,35685.395730,44978.901855,0.793381,15,minor,fill,1987-2020,drop,Personal Care and Service Occupations (major group)
+41-1000,90371.093544,191176.914389,0.472709,18,minor,fill,1987-2020,drop,Sales and Related Occupations (major group)
+41-2000,222136.110201,454915.949631,0.488301,18,minor,fill,1987-2020,drop,Sales and Related Occupations (major group)
+41-3000,91581.424666,165954.143682,0.551848,17,minor,fill,1987-2020,drop,Sales and Related Occupations (major group)
+41-4000,155237.483100,294596.357303,0.526950,18,minor,fill,1987-2020,drop,Sales and Related Occupations (major group)
+41-9000,48471.860950,216833.630775,0.223544,18,minor,fill,1987-2020,drop,Sales and Related Occupations (major group)
+43-1000,87510.862557,164105.886528,0.533259,18,minor,fill,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-2000,9271.674742,17314.390823,0.535490,18,minor,fill,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-3000,148644.602390,282163.545573,0.526803,18,minor,fill,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-4000,200994.407767,373642.212054,0.537933,18,minor,fill,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-5000,113815.803735,203364.537615,0.559664,18,minor,fill,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-6000,160666.297170,301806.749777,0.532348,18,minor,fill,1987-2020,drop,Office and Administrative Support Occupations (major group)
+43-9000,145097.133248,279516.023910,0.519101,18,minor,fill,1987-2020,drop,Office and Administrative Support Occupations (major group)
+45-1000,480.943501,840.879114,0.571953,13,minor,fill,1987-2020,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,3546.671952,6354.303493,0.558153,17,minor,fill,1987-2020,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,510.258136,891.742867,0.572203,9,minor,fill,1987-2020,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,38422.741287,60208.248287,0.638164,18,minor,fill,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-2000,251124.617818,351401.761479,0.714637,18,minor,fill,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-3000,14711.212550,19270.154612,0.763420,15,minor,fill,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-4000,8810.550844,13772.162115,0.639736,16,minor,fill,1987-2020,drop,Construction and Extraction Occupations (major group)
+47-5000,10329.223463,33311.673920,0.310078,13,minor,fill,1987-2020,drop,Construction and Extraction Occupations (major group)
+49-1000,31360.978703,73512.506500,0.426607,18,minor,fill,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,40889.881695,84633.749152,0.483139,18,minor,fill,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,81677.045285,151960.484656,0.537489,18,minor,fill,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,122326.820026,351142.311881,0.348368,18,minor,fill,1987-2020,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,53311.524492,101580.824388,0.524819,18,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-2000,74957.548872,135935.705005,0.551419,15,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-3000,23593.194459,41398.674348,0.569902,11,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-4000,121320.541094,221216.534659,0.548424,16,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-5000,22852.765149,42568.343633,0.536849,14,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-6000,37302.723697,62550.162648,0.596365,14,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-7000,14174.823526,25236.347492,0.561683,13,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-8000,18646.838893,47241.961553,0.394709,17,minor,fill,1987-2020,drop,Production Occupations (major group)
+51-9000,121123.929354,218202.713512,0.555098,18,minor,fill,1987-2020,drop,Production Occupations (major group)
+53-1000,21772.125283,40627.518882,0.535896,18,minor,fill,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-2000,18701.516200,29515.896144,0.633608,15,minor,fill,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-3000,153436.531560,273269.374365,0.561485,18,minor,fill,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-4000,6680.802794,9977.050417,0.669617,4,minor,fill,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-5000,3723.218753,7859.176067,0.473742,11,minor,fill,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-6000,9394.763476,16728.628755,0.561598,16,minor,fill,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+53-7000,156894.487000,291075.128852,0.539017,18,minor,fill,1987-2020,drop,Transportation and Material Moving Occupations (major group)
+11-1000,355272.387002,679425.486276,0.522901,19,minor,fill,1987-2018,keep,Management Occupations (major group)
+11-2000,90128.077694,170328.776396,0.529142,19,minor,fill,1987-2018,keep,Management Occupations (major group)
+11-3000,201404.745685,366399.262655,0.549687,19,minor,fill,1987-2018,keep,Management Occupations (major group)
+11-9000,125599.382790,289951.473230,0.433174,19,minor,fill,1987-2018,keep,Management Occupations (major group)
+13-1000,148272.551110,247582.938631,0.598880,19,minor,fill,1987-2018,keep,Business and Financial Operations Occupations (major group)
+13-2000,160709.091232,312347.235795,0.514521,19,minor,fill,1987-2018,keep,Business and Financial Operations Occupations (major group)
+15-1000,235674.760925,394692.572121,0.597110,19,minor,fill,1987-2018,keep,Computer and Mathematical Science Occupations (major group)
+15-2000,11582.151796,18393.743797,0.629679,14,minor,fill,1987-2018,keep,Computer and Mathematical Science Occupations (major group)
+17-1000,14881.974035,21564.410510,0.690117,17,minor,fill,1987-2018,keep,Architecture and Engineering Occupations (major group)
+17-2000,122692.326650,208162.574725,0.589406,19,minor,fill,1987-2018,keep,Architecture and Engineering Occupations (major group)
+17-3000,45796.234661,78516.710799,0.583267,18,minor,fill,1987-2018,keep,Architecture and Engineering Occupations (major group)
+19-1000,10973.837908,15461.378261,0.709758,16,minor,fill,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,15725.409289,26363.647742,0.596481,15,minor,fill,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,20664.935068,32582.963193,0.634225,18,minor,fill,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,11243.570748,20273.985469,0.554581,16,minor,fill,1987-2018,keep,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,36304.107546,42387.094501,0.856490,14,minor,fill,1987-2018,keep,Community and Social Services Occupations (major group)
+21-2000,4089.378251,4907.724705,0.833253,5,minor,fill,1987-2018,keep,Community and Social Services Occupations (major group)
+23-1000,80675.285066,110643.990444,0.729143,17,minor,fill,1987-2018,keep,Legal Occupations (major group)
+23-2000,16379.434023,24758.357838,0.661572,16,minor,fill,1987-2018,keep,Legal Occupations (major group)
+25-1000,14761.344346,17950.116637,0.822354,12,minor,fill,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-2000,53502.118638,64280.672754,0.832320,9,minor,fill,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-3000,4486.132347,5731.168251,0.782761,12,minor,fill,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-4000,4041.503859,5955.125119,0.678660,11,minor,fill,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+25-9000,14637.766608,17670.483578,0.828374,15,minor,fill,1987-2018,keep,"Education, Training, and Library Occupations (major group)"
+27-1000,28399.622701,48272.675066,0.588317,18,minor,fill,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,19744.043576,32915.140903,0.599847,16,minor,fill,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,31114.974412,61243.348654,0.508055,19,minor,fill,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,11397.811143,25858.694772,0.440773,16,minor,fill,1987-2018,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,289057.969916,340846.228005,0.848060,18,minor,fill,1987-2018,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,118852.993422,139767.425595,0.850363,18,minor,fill,1987-2018,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2457.240116,4422.220280,0.555658,18,minor,fill,1987-2018,keep,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,49955.664404,59912.087193,0.833816,11,minor,fill,1987-2018,keep,Healthcare Support Occupations (major group)
+31-2000,5426.274536,6203.633070,0.874693,6,minor,fill,1987-2018,keep,Healthcare Support Occupations (major group)
+31-9000,32521.034904,38479.778566,0.845146,15,minor,fill,1987-2018,keep,Healthcare Support Occupations (major group)
+33-1000,156.673650,194.498347,0.805527,6,minor,fill,1987-2018,keep,Protective Service Occupations (major group)
+33-2000,377.901030,506.764165,0.745714,9,minor,fill,1987-2018,keep,Protective Service Occupations (major group)
+33-3000,762.725586,954.661633,0.798949,5,minor,fill,1987-2018,keep,Protective Service Occupations (major group)
+33-9000,29490.506829,54347.265643,0.542631,19,minor,fill,1987-2018,keep,Protective Service Occupations (major group)
+35-1000,24320.394638,38024.395957,0.639600,16,minor,fill,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+35-2000,54076.991056,82055.315805,0.659031,17,minor,fill,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+35-3000,96943.531860,153065.111337,0.633348,17,minor,fill,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+35-9000,21819.316367,34149.042336,0.638944,15,minor,fill,1987-2018,keep,Food Preparation and Serving Related Occupations (major group)
+37-1000,11301.547596,27071.764287,0.417466,19,minor,fill,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,64311.213631,144020.153742,0.446543,19,minor,fill,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,24506.519251,50426.026127,0.485990,19,minor,fill,1987-2018,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6490.992508,9236.870542,0.702726,14,minor,fill,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-2000,4199.300993,6265.724392,0.670202,13,minor,fill,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-3000,11442.300254,23372.949036,0.489553,13,minor,fill,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-4000,1590.213222,1979.998367,0.803139,2,minor,fill,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-5000,17611.288670,22014.011928,0.800004,12,minor,fill,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-6000,12115.854358,22738.407213,0.532837,12,minor,fill,1987-2018,keep,Personal Care and Service Occupations (major group)
+39-9000,33886.720876,42796.574882,0.791809,15,minor,fill,1987-2018,keep,Personal Care and Service Occupations (major group)
+41-1000,87111.723089,182837.551438,0.476443,19,minor,fill,1987-2018,keep,Sales and Related Occupations (major group)
+41-2000,214527.873266,436038.349516,0.491993,19,minor,fill,1987-2018,keep,Sales and Related Occupations (major group)
+41-3000,86579.994721,156117.262024,0.554583,17,minor,fill,1987-2018,keep,Sales and Related Occupations (major group)
+41-4000,150434.725910,282894.966801,0.531769,19,minor,fill,1987-2018,keep,Sales and Related Occupations (major group)
+41-9000,46252.623386,206148.715666,0.224365,18,minor,fill,1987-2018,keep,Sales and Related Occupations (major group)
+43-1000,83829.021060,156638.766198,0.535174,19,minor,fill,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-2000,8834.945417,16451.923001,0.537016,19,minor,fill,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-3000,142973.379809,270111.164076,0.529313,19,minor,fill,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-4000,191565.606442,355166.362744,0.539369,19,minor,fill,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-5000,110209.675795,195972.100629,0.562374,19,minor,fill,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-6000,153476.178288,287885.553819,0.533115,19,minor,fill,1987-2018,keep,Office and Administrative Support Occupations (major group)
+43-9000,139081.464183,266899.956571,0.521100,19,minor,fill,1987-2018,keep,Office and Administrative Support Occupations (major group)
+45-1000,5527.696612,8083.639931,0.683813,14,minor,fill,1987-2018,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,42219.654043,61850.406364,0.682609,18,minor,fill,1987-2018,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,11009.680215,15971.252830,0.689344,10,minor,fill,1987-2018,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,36788.350247,57741.325841,0.637123,19,minor,fill,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-2000,240626.182771,336078.970965,0.715981,19,minor,fill,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-3000,14049.192273,18347.102072,0.765744,15,minor,fill,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-4000,8376.116882,13147.287213,0.637098,16,minor,fill,1987-2018,keep,Construction and Extraction Occupations (major group)
+47-5000,10001.697007,32689.431453,0.305961,13,minor,fill,1987-2018,keep,Construction and Extraction Occupations (major group)
+49-1000,30274.107866,70629.173519,0.428635,19,minor,fill,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,39165.050006,80716.091107,0.485220,18,minor,fill,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,79685.138431,147527.708479,0.540137,19,minor,fill,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,118730.784667,337598.799961,0.351692,19,minor,fill,1987-2018,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,52393.152730,99067.459406,0.528863,19,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-2000,73219.515404,131836.060309,0.555383,15,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-3000,23065.264970,40187.875984,0.573936,12,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-4000,118543.003659,214733.618284,0.552047,17,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-5000,22212.898187,41085.420284,0.540652,14,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-6000,36220.035304,60536.807810,0.598314,14,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-7000,14500.947159,25429.646682,0.570238,14,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-8000,18023.288189,45670.437485,0.394638,17,minor,fill,1987-2018,keep,Production Occupations (major group)
+51-9000,119973.981226,214269.322853,0.559921,19,minor,fill,1987-2018,keep,Production Occupations (major group)
+53-1000,21310.112538,39550.431424,0.538809,19,minor,fill,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-2000,18499.685939,29239.797972,0.632689,16,minor,fill,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-3000,151132.230059,267723.248253,0.564509,19,minor,fill,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-4000,6345.321267,9531.062342,0.665752,4,minor,fill,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-5000,3538.892005,7502.351308,0.471704,11,minor,fill,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-6000,8992.169227,16029.132210,0.560989,16,minor,fill,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+53-7000,157008.510969,288167.741403,0.544851,19,minor,fill,1987-2018,keep,Transportation and Material Moving Occupations (major group)
+11-1000,350845.507124,673063.751871,0.521266,18,minor,fill,1987-2018,drop,Management Occupations (major group)
+11-2000,89742.703014,169774.966166,0.528598,18,minor,fill,1987-2018,drop,Management Occupations (major group)
+11-3000,200665.559282,365337.000363,0.549262,18,minor,fill,1987-2018,drop,Management Occupations (major group)
+11-9000,124497.725233,288368.314668,0.431732,18,minor,fill,1987-2018,drop,Management Occupations (major group)
+13-1000,147960.424955,247134.391629,0.598704,18,minor,fill,1987-2018,drop,Business and Financial Operations Occupations (major group)
+13-2000,160411.724216,311919.898703,0.514272,18,minor,fill,1987-2018,drop,Business and Financial Operations Occupations (major group)
+15-1000,235574.294665,394548.195115,0.597074,18,minor,fill,1987-2018,drop,Computer and Mathematical Science Occupations (major group)
+15-2000,11582.151796,18393.743797,0.629679,14,minor,fill,1987-2018,drop,Computer and Mathematical Science Occupations (major group)
+17-1000,14881.974035,21564.410510,0.690117,17,minor,fill,1987-2018,drop,Architecture and Engineering Occupations (major group)
+17-2000,122614.802681,208051.167389,0.589349,18,minor,fill,1987-2018,drop,Architecture and Engineering Occupations (major group)
+17-3000,45796.234661,78516.710799,0.583267,18,minor,fill,1987-2018,drop,Architecture and Engineering Occupations (major group)
+19-1000,10533.415240,14828.460243,0.710351,15,minor,fill,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,15725.409289,26363.647742,0.596481,15,minor,fill,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,20664.935068,32582.963193,0.634225,18,minor,fill,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,10978.856596,19893.572813,0.551880,15,minor,fill,1987-2018,drop,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,36304.107546,42387.094501,0.856490,14,minor,fill,1987-2018,drop,Community and Social Services Occupations (major group)
+21-2000,4089.378251,4907.724705,0.833253,5,minor,fill,1987-2018,drop,Community and Social Services Occupations (major group)
+23-1000,80675.285066,110643.990444,0.729143,17,minor,fill,1987-2018,drop,Legal Occupations (major group)
+23-2000,16379.434023,24758.357838,0.661572,16,minor,fill,1987-2018,drop,Legal Occupations (major group)
+25-1000,14761.344346,17950.116637,0.822354,12,minor,fill,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-2000,53502.118638,64280.672754,0.832320,9,minor,fill,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-3000,4486.132347,5731.168251,0.782761,12,minor,fill,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-4000,4041.503859,5955.125119,0.678660,11,minor,fill,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+25-9000,14597.493265,17612.607983,0.828809,14,minor,fill,1987-2018,drop,"Education, Training, and Library Occupations (major group)"
+27-1000,28399.622701,48272.675066,0.588317,18,minor,fill,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,19714.780053,32873.087184,0.599724,15,minor,fill,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,31101.530027,61224.028138,0.507995,18,minor,fill,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,11397.811143,25858.694772,0.440773,16,minor,fill,1987-2018,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,288933.048344,340666.707015,0.848140,17,minor,fill,1987-2018,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,118798.613334,139689.277624,0.850449,17,minor,fill,1987-2018,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2435.868440,4391.507695,0.554677,17,minor,fill,1987-2018,drop,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,49955.664404,59912.087193,0.833816,11,minor,fill,1987-2018,drop,Healthcare Support Occupations (major group)
+31-2000,5426.274536,6203.633070,0.874693,6,minor,fill,1987-2018,drop,Healthcare Support Occupations (major group)
+31-9000,32487.850379,38432.090095,0.845331,14,minor,fill,1987-2018,drop,Healthcare Support Occupations (major group)
+33-1000,156.673650,194.498347,0.805527,6,minor,fill,1987-2018,drop,Protective Service Occupations (major group)
+33-2000,377.901030,506.764165,0.745714,9,minor,fill,1987-2018,drop,Protective Service Occupations (major group)
+33-3000,762.725586,954.661633,0.798949,5,minor,fill,1987-2018,drop,Protective Service Occupations (major group)
+33-9000,29389.629639,54202.298101,0.542221,18,minor,fill,1987-2018,drop,Protective Service Occupations (major group)
+35-1000,24320.394638,38024.395957,0.639600,16,minor,fill,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+35-2000,54076.991056,82055.315805,0.659031,17,minor,fill,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+35-3000,96943.531860,153065.111337,0.633348,17,minor,fill,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+35-9000,21819.316367,34149.042336,0.638944,15,minor,fill,1987-2018,drop,Food Preparation and Serving Related Occupations (major group)
+37-1000,11213.230904,26944.847056,0.416155,18,minor,fill,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,64093.954679,143707.937511,0.446001,18,minor,fill,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,23619.795735,49151.742737,0.480548,18,minor,fill,1987-2018,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6437.370037,9159.811321,0.702784,13,minor,fill,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-2000,3126.928004,4724.649791,0.661833,12,minor,fill,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-3000,11442.300254,23372.949036,0.489553,13,minor,fill,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-4000,1590.213222,1979.998367,0.803139,2,minor,fill,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-5000,17611.288670,22014.011928,0.800004,12,minor,fill,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-6000,12115.854358,22738.407213,0.532837,12,minor,fill,1987-2018,drop,Personal Care and Service Occupations (major group)
+39-9000,33886.720876,42796.574882,0.791809,15,minor,fill,1987-2018,drop,Personal Care and Service Occupations (major group)
+41-1000,87056.247557,182757.829239,0.476348,18,minor,fill,1987-2018,drop,Sales and Related Occupations (major group)
+41-2000,214448.790866,435924.702604,0.491940,18,minor,fill,1987-2018,drop,Sales and Related Occupations (major group)
+41-3000,86579.994721,156117.262024,0.554583,17,minor,fill,1987-2018,drop,Sales and Related Occupations (major group)
+41-4000,149755.981643,281919.564062,0.531201,18,minor,fill,1987-2018,drop,Sales and Related Occupations (major group)
+41-9000,46252.623386,206148.715666,0.224365,18,minor,fill,1987-2018,drop,Sales and Related Occupations (major group)
+43-1000,83314.763932,155899.742923,0.534412,18,minor,fill,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-2000,8815.205277,16423.555045,0.536742,18,minor,fill,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-3000,141503.179081,267998.383335,0.528000,18,minor,fill,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-4000,191158.975280,354582.005469,0.539111,18,minor,fill,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-5000,109667.690316,195193.229785,0.561842,18,minor,fill,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-6000,152522.612766,286515.213814,0.532337,18,minor,fill,1987-2018,drop,Office and Administrative Support Occupations (major group)
+43-9000,137945.268580,265267.164433,0.520024,18,minor,fill,1987-2018,drop,Office and Administrative Support Occupations (major group)
+45-1000,464.379412,807.300812,0.575225,13,minor,fill,1987-2018,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,3415.953320,6086.788483,0.561208,17,minor,fill,1987-2018,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,496.526956,863.120097,0.575270,9,minor,fill,1987-2018,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,36739.382027,57670.955103,0.637052,18,minor,fill,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-2000,240122.913310,335355.737731,0.716024,18,minor,fill,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-3000,14049.192273,18347.102072,0.765744,15,minor,fill,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-4000,8376.116882,13147.287213,0.637098,16,minor,fill,1987-2018,drop,Construction and Extraction Occupations (major group)
+47-5000,10001.697007,32689.431453,0.305961,13,minor,fill,1987-2018,drop,Construction and Extraction Occupations (major group)
+49-1000,30156.770222,70460.551159,0.427995,18,minor,fill,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,39165.050006,80716.091107,0.485220,18,minor,fill,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,78546.048597,145890.757130,0.538389,18,minor,fill,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,117703.090055,336121.931297,0.350180,18,minor,fill,1987-2018,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,51963.559338,98450.103811,0.527816,18,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-2000,73219.515404,131836.060309,0.555383,15,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-3000,22998.842754,40092.422638,0.573646,11,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-4000,118496.820015,214667.249175,0.552002,16,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-5000,22212.898187,41085.420284,0.540652,14,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-6000,36220.035304,60536.807810,0.598314,14,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-7000,13839.485206,24479.079831,0.565360,13,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-8000,18023.288189,45670.437485,0.394638,17,minor,fill,1987-2018,drop,Production Occupations (major group)
+51-9000,117985.357583,211411.532310,0.558084,18,minor,fill,1987-2018,drop,Production Occupations (major group)
+53-1000,20891.229906,38948.467936,0.536381,18,minor,fill,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-2000,17757.464637,28173.174318,0.630297,15,minor,fill,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-3000,146736.453474,261406.211443,0.561335,18,minor,fill,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-4000,6345.321267,9531.062342,0.665752,4,minor,fill,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-5000,3538.892005,7502.351308,0.471704,11,minor,fill,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-6000,8992.169227,16029.132210,0.560989,16,minor,fill,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+53-7000,151081.189913,279649.768625,0.540251,18,minor,fill,1987-2018,drop,Transportation and Material Moving Occupations (major group)
+11-1000,339154.643976,647238.493019,0.524003,19,minor,fill,1987-2016,keep,Management Occupations (major group)
+11-2000,86029.040824,161731.080564,0.531926,19,minor,fill,1987-2016,keep,Management Occupations (major group)
+11-3000,192061.214700,348145.597767,0.551669,19,minor,fill,1987-2016,keep,Management Occupations (major group)
+11-9000,119357.567396,274718.383039,0.434472,19,minor,fill,1987-2016,keep,Management Occupations (major group)
+13-1000,140906.900803,234293.315745,0.601412,19,minor,fill,1987-2016,keep,Business and Financial Operations Occupations (major group)
+13-2000,152017.755704,294716.212304,0.515811,19,minor,fill,1987-2016,keep,Business and Financial Operations Occupations (major group)
+15-1000,223544.589256,369834.003186,0.604446,19,minor,fill,1987-2016,keep,Computer and Mathematical Science Occupations (major group)
+15-2000,10960.400721,17256.693806,0.635139,14,minor,fill,1987-2016,keep,Computer and Mathematical Science Occupations (major group)
+17-1000,14026.301155,20101.354167,0.697779,17,minor,fill,1987-2016,keep,Architecture and Engineering Occupations (major group)
+17-2000,117757.480258,199428.439330,0.590475,19,minor,fill,1987-2016,keep,Architecture and Engineering Occupations (major group)
+17-3000,43919.240997,74860.928053,0.586678,18,minor,fill,1987-2016,keep,Architecture and Engineering Occupations (major group)
+19-1000,10431.246821,14543.758395,0.717232,16,minor,fill,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,15006.827659,25354.996702,0.591869,15,minor,fill,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,19571.481589,30460.309745,0.642524,18,minor,fill,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,10772.293600,19590.948805,0.549861,16,minor,fill,1987-2016,keep,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,34254.943201,39051.370906,0.877176,14,minor,fill,1987-2016,keep,Community and Social Services Occupations (major group)
+21-2000,3890.786238,4673.720920,0.832482,5,minor,fill,1987-2016,keep,Community and Social Services Occupations (major group)
+23-1000,75951.528166,102436.748304,0.741448,17,minor,fill,1987-2016,keep,Legal Occupations (major group)
+23-2000,15419.696957,23021.822276,0.669786,16,minor,fill,1987-2016,keep,Legal Occupations (major group)
+25-1000,13738.583514,15116.688322,0.908836,12,minor,fill,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-2000,49888.929111,54751.253171,0.911192,9,minor,fill,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-3000,4230.564658,5217.305995,0.810871,12,minor,fill,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-4000,3801.843051,5360.365358,0.709251,11,minor,fill,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+25-9000,13688.998217,15344.798445,0.892094,15,minor,fill,1987-2016,keep,"Education, Training, and Library Occupations (major group)"
+27-1000,27039.592604,45408.057093,0.595480,18,minor,fill,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,18666.949480,30315.632398,0.615753,16,minor,fill,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,29557.495393,57151.468674,0.517178,19,minor,fill,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,10821.054071,24076.211983,0.449450,16,minor,fill,1987-2016,keep,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,273083.735904,315676.136505,0.865076,18,minor,fill,1987-2016,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,112298.353715,129484.024532,0.867276,18,minor,fill,1987-2016,keep,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2339.699113,4223.639961,0.553953,18,minor,fill,1987-2016,keep,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,47149.778179,55419.926336,0.850773,11,minor,fill,1987-2016,keep,Healthcare Support Occupations (major group)
+31-2000,5120.935574,5726.425058,0.894264,6,minor,fill,1987-2016,keep,Healthcare Support Occupations (major group)
+31-9000,30730.670905,35685.729331,0.861147,15,minor,fill,1987-2016,keep,Healthcare Support Occupations (major group)
+33-1000,147.524917,180.863110,0.815672,6,minor,fill,1987-2016,keep,Protective Service Occupations (major group)
+33-2000,357.437074,477.910596,0.747916,9,minor,fill,1987-2016,keep,Protective Service Occupations (major group)
+33-3000,719.032851,886.946766,0.810683,5,minor,fill,1987-2016,keep,Protective Service Occupations (major group)
+33-9000,27884.198113,51338.556628,0.543143,19,minor,fill,1987-2016,keep,Protective Service Occupations (major group)
+35-1000,22914.996738,35398.197077,0.647349,16,minor,fill,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+35-2000,50998.391869,76400.787536,0.667511,17,minor,fill,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+35-3000,91348.299528,142557.486560,0.640782,17,minor,fill,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+35-9000,20525.380192,31716.577518,0.647150,15,minor,fill,1987-2016,keep,Food Preparation and Serving Related Occupations (major group)
+37-1000,10678.616118,25562.496472,0.417745,19,minor,fill,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,60839.504182,135914.495800,0.447631,19,minor,fill,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,23161.223134,47658.961223,0.485978,19,minor,fill,1987-2016,keep,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6151.143718,8660.961613,0.710215,14,minor,fill,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-2000,3992.000691,6003.655416,0.664928,13,minor,fill,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-3000,10811.940091,21756.275605,0.496957,13,minor,fill,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-4000,1521.079398,1922.087820,0.791368,2,minor,fill,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-5000,16840.563198,21342.910751,0.789047,12,minor,fill,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-6000,11553.272684,21390.482279,0.540113,12,minor,fill,1987-2016,keep,Personal Care and Service Occupations (major group)
+39-9000,32029.977703,39673.599486,0.807337,15,minor,fill,1987-2016,keep,Personal Care and Service Occupations (major group)
+41-1000,83857.960517,175410.916577,0.478066,19,minor,fill,1987-2016,keep,Sales and Related Occupations (major group)
+41-2000,206987.750467,421006.504415,0.491650,19,minor,fill,1987-2016,keep,Sales and Related Occupations (major group)
+41-3000,81596.412345,146473.572356,0.557073,17,minor,fill,1987-2016,keep,Sales and Related Occupations (major group)
+41-4000,144982.269210,269096.699099,0.538774,19,minor,fill,1987-2016,keep,Sales and Related Occupations (major group)
+41-9000,44081.849125,196042.484052,0.224859,18,minor,fill,1987-2016,keep,Sales and Related Occupations (major group)
+43-1000,79705.648132,148259.677913,0.537608,19,minor,fill,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-2000,8391.503970,15467.609485,0.542521,19,minor,fill,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-3000,135886.198839,255970.386993,0.530867,19,minor,fill,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-4000,181931.140299,335245.857671,0.542680,19,minor,fill,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-5000,106252.442754,188271.936488,0.564356,19,minor,fill,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-6000,145517.245636,271520.220011,0.535935,19,minor,fill,1987-2016,keep,Office and Administrative Support Occupations (major group)
+43-9000,132039.604090,252290.366729,0.523364,19,minor,fill,1987-2016,keep,Office and Administrative Support Occupations (major group)
+45-1000,5266.684932,8028.086516,0.656032,14,minor,fill,1987-2016,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,40216.045192,61426.010612,0.654707,18,minor,fill,1987-2016,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,10489.010996,15906.372796,0.659422,10,minor,fill,1987-2016,keep,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,35211.638044,56417.163685,0.624130,19,minor,fill,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-2000,230416.957510,326126.710711,0.706526,19,minor,fill,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-3000,13439.866480,17783.801280,0.755736,15,minor,fill,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-4000,7965.437235,12668.635803,0.628753,16,minor,fill,1987-2016,keep,Construction and Extraction Occupations (major group)
+47-5000,9636.227572,33384.748651,0.288642,13,minor,fill,1987-2016,keep,Construction and Extraction Occupations (major group)
+49-1000,29098.902440,67698.131096,0.429833,19,minor,fill,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,37546.354925,76381.613890,0.491563,18,minor,fill,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,76582.040323,142139.999812,0.538779,19,minor,fill,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,114189.225849,323321.064806,0.353176,19,minor,fill,1987-2016,keep,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,51071.201226,96610.083463,0.528632,19,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-2000,71546.235217,128738.857791,0.555747,15,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-3000,22474.481367,39229.374553,0.572899,12,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-4000,115828.347798,209976.737950,0.551625,17,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-5000,21609.812549,39769.401979,0.543378,14,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-6000,35142.560673,58906.596264,0.596581,14,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-7000,14146.980420,24871.704515,0.568798,14,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-8000,17416.944750,44194.239755,0.394100,17,minor,fill,1987-2016,keep,Production Occupations (major group)
+51-9000,116845.307572,209162.134602,0.558635,19,minor,fill,1987-2016,keep,Production Occupations (major group)
+53-1000,20479.191333,37830.895703,0.541335,19,minor,fill,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-2000,17679.652828,27562.891038,0.641430,16,minor,fill,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-3000,144892.149607,254619.137962,0.569054,19,minor,fill,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-4000,6070.366540,8958.417879,0.677616,4,minor,fill,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-5000,3379.853443,7109.551578,0.475396,11,minor,fill,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-6000,8605.296071,15315.596742,0.561865,16,minor,fill,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+53-7000,151212.096013,277917.014325,0.544091,19,minor,fill,1987-2016,keep,Transportation and Material Moving Occupations (major group)
+11-1000,334941.485788,640894.537017,0.522616,18,minor,fill,1987-2016,drop,Management Occupations (major group)
+11-2000,85662.271331,161178.818003,0.531474,18,minor,fill,1987-2016,drop,Management Occupations (major group)
+11-3000,191357.714870,347086.304057,0.551326,18,minor,fill,1987-2016,drop,Management Occupations (major group)
+11-9000,118309.095857,273139.648746,0.433145,18,minor,fill,1987-2016,drop,Management Occupations (major group)
+13-1000,140609.843530,233846.022245,0.601292,18,minor,fill,1987-2016,drop,Business and Financial Operations Occupations (major group)
+13-2000,151734.745026,294290.069441,0.515596,18,minor,fill,1987-2016,drop,Business and Financial Operations Occupations (major group)
+15-1000,223448.973324,369690.029654,0.604423,18,minor,fill,1987-2016,drop,Computer and Mathematical Science Occupations (major group)
+15-2000,10960.400721,17256.693806,0.635139,14,minor,fill,1987-2016,drop,Computer and Mathematical Science Occupations (major group)
+17-1000,14026.301155,20101.354167,0.697779,17,minor,fill,1987-2016,drop,Architecture and Engineering Occupations (major group)
+17-2000,117683.699006,199317.343330,0.590434,18,minor,fill,1987-2016,drop,Architecture and Engineering Occupations (major group)
+17-3000,43919.240997,74860.928053,0.586678,18,minor,fill,1987-2016,drop,Architecture and Engineering Occupations (major group)
+19-1000,10012.086956,13912.609120,0.719641,15,minor,fill,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-2000,15006.827659,25354.996702,0.591869,15,minor,fill,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-3000,19571.481589,30460.309745,0.642524,18,minor,fill,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+19-4000,10520.359365,19211.599245,0.547605,15,minor,fill,1987-2016,drop,"Life, Physical, and Social Science Occupations (major group)"
+21-1000,34254.943201,39051.370906,0.877176,14,minor,fill,1987-2016,drop,Community and Social Services Occupations (major group)
+21-2000,3890.786238,4673.720920,0.832482,5,minor,fill,1987-2016,drop,Community and Social Services Occupations (major group)
+23-1000,75951.528166,102436.748304,0.741448,17,minor,fill,1987-2016,drop,Legal Occupations (major group)
+23-2000,15419.696957,23021.822276,0.669786,16,minor,fill,1987-2016,drop,Legal Occupations (major group)
+25-1000,13738.583514,15116.688322,0.908836,12,minor,fill,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-2000,49888.929111,54751.253171,0.911192,9,minor,fill,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-3000,4230.564658,5217.305995,0.810871,12,minor,fill,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-4000,3801.843051,5360.365358,0.709251,11,minor,fill,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+25-9000,13650.669198,15287.084589,0.892954,14,minor,fill,1987-2016,drop,"Education, Training, and Library Occupations (major group)"
+27-1000,27039.592604,45408.057093,0.595480,18,minor,fill,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-2000,18639.098747,30273.696202,0.615686,15,minor,fill,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-3000,29544.700078,57132.202151,0.517129,18,minor,fill,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+27-4000,10821.054071,24076.211983,0.449450,16,minor,fill,1987-2016,drop,"Arts, Design, Entertainment, Sports, and Media Occupations (major group)"
+29-1000,272964.845318,315497.117201,0.865190,17,minor,fill,1987-2016,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-2000,112246.598999,129406.094953,0.867398,17,minor,fill,1987-2016,drop,Healthcare Practitioner and Technical Occupations (major group)
+29-9000,2319.359222,4193.013205,0.553149,17,minor,fill,1987-2016,drop,Healthcare Practitioner and Technical Occupations (major group)
+31-1000,47149.778179,55419.926336,0.850773,11,minor,fill,1987-2016,drop,Healthcare Support Occupations (major group)
+31-2000,5120.935574,5726.425058,0.894264,6,minor,fill,1987-2016,drop,Healthcare Support Occupations (major group)
+31-9000,30699.088469,35638.174129,0.861410,14,minor,fill,1987-2016,drop,Healthcare Support Occupations (major group)
+33-1000,147.524917,180.863110,0.815672,6,minor,fill,1987-2016,drop,Protective Service Occupations (major group)
+33-2000,357.437074,477.910596,0.747916,9,minor,fill,1987-2016,drop,Protective Service Occupations (major group)
+33-3000,719.032851,886.946766,0.810683,5,minor,fill,1987-2016,drop,Protective Service Occupations (major group)
+33-9000,27788.191090,51193.994211,0.542802,18,minor,fill,1987-2016,drop,Protective Service Occupations (major group)
+35-1000,22914.996738,35398.197077,0.647349,16,minor,fill,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+35-2000,50998.391869,76400.787536,0.667511,17,minor,fill,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+35-3000,91348.299528,142557.486560,0.640782,17,minor,fill,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+35-9000,20525.380192,31716.577518,0.647150,15,minor,fill,1987-2016,drop,Food Preparation and Serving Related Occupations (major group)
+37-1000,10594.563195,25435.933921,0.416520,18,minor,fill,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-2000,60632.734096,135603.152083,0.447134,18,minor,fill,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+37-3000,22317.309014,46388.238926,0.481098,18,minor,fill,1987-2016,drop,Building and Grounds Cleaning and Maintenance Occupations (major group)
+39-1000,6100.110043,8584.117739,0.710627,13,minor,fill,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-2000,2971.399915,4466.887478,0.665206,12,minor,fill,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-3000,10811.940091,21756.275605,0.496957,13,minor,fill,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-4000,1521.079398,1922.087820,0.791368,2,minor,fill,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-5000,16840.563198,21342.910751,0.789047,12,minor,fill,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-6000,11553.272684,21390.482279,0.540113,12,minor,fill,1987-2016,drop,Personal Care and Service Occupations (major group)
+39-9000,32029.977703,39673.599486,0.807337,15,minor,fill,1987-2016,drop,Personal Care and Service Occupations (major group)
+41-1000,83805.163243,175331.417168,0.477981,18,minor,fill,1987-2016,drop,Sales and Related Occupations (major group)
+41-2000,206912.486021,420893.175099,0.491603,18,minor,fill,1987-2016,drop,Sales and Related Occupations (major group)
+41-3000,81596.412345,146473.572356,0.557073,17,minor,fill,1987-2016,drop,Sales and Related Occupations (major group)
+41-4000,144336.293478,268124.022205,0.538319,18,minor,fill,1987-2016,drop,Sales and Related Occupations (major group)
+41-9000,44081.849125,196042.484052,0.224859,18,minor,fill,1987-2016,drop,Sales and Related Occupations (major group)
+43-1000,79216.218401,147522.719900,0.536976,18,minor,fill,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-2000,8372.716848,15439.320807,0.542298,18,minor,fill,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-3000,134486.976723,253863.510596,0.529761,18,minor,fill,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-4000,181544.140548,334663.133433,0.542468,18,minor,fill,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-5000,105736.623346,187495.242263,0.563943,18,minor,fill,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-6000,144609.716519,270153.709537,0.535287,18,minor,fill,1987-2016,drop,Office and Administrative Support Occupations (major group)
+43-9000,130958.261939,250662.137567,0.522449,18,minor,fill,1987-2016,drop,Office and Administrative Support Occupations (major group)
+45-1000,447.815456,772.081741,0.580010,13,minor,fill,1987-2016,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-2000,3285.716400,5818.228865,0.564728,17,minor,fill,1987-2016,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+45-4000,483.413610,840.461014,0.575177,9,minor,fill,1987-2016,drop,"Farming, Fishing, and Forestry Occupations (major group)"
+47-1000,35165.033921,56346.989603,0.624080,18,minor,fill,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-2000,229937.984980,325405.498614,0.706620,18,minor,fill,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-3000,13439.866480,17783.801280,0.755736,15,minor,fill,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-4000,7965.437235,12668.635803,0.628753,16,minor,fill,1987-2016,drop,Construction and Extraction Occupations (major group)
+47-5000,9636.227572,33384.748651,0.288642,13,minor,fill,1987-2016,drop,Construction and Extraction Occupations (major group)
+49-1000,28987.229642,67529.979966,0.429250,18,minor,fill,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-2000,37546.354925,76381.613890,0.491563,18,minor,fill,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-3000,75497.943669,140507.623061,0.537323,18,minor,fill,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+49-9000,113211.146460,321848.323376,0.351753,18,minor,fill,1987-2016,drop,"Installation, Maintenance, and Repair Occupations (major group)"
+51-1000,50662.347820,95994.453120,0.527763,18,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-2000,71546.235217,128738.857791,0.555747,15,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-3000,22411.265895,39134.187959,0.572677,11,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-4000,115784.393817,209910.554315,0.551589,16,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-5000,21609.812549,39769.401979,0.543378,14,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-6000,35142.560673,58906.596264,0.596581,14,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-7000,13517.452644,23923.794103,0.565021,13,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-8000,17416.944750,44194.239755,0.394100,17,minor,fill,1987-2016,drop,Production Occupations (major group)
+51-9000,114952.691053,206312.330396,0.557178,18,minor,fill,1987-2016,drop,Production Occupations (major group)
+53-1000,20080.531591,37230.614452,0.539355,18,minor,fill,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-2000,16973.264617,26499.248154,0.640519,15,minor,fill,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-3000,140708.593101,248319.754645,0.566643,18,minor,fill,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-4000,6070.366540,8958.417879,0.677616,4,minor,fill,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-5000,3379.853443,7109.551578,0.475396,11,minor,fill,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-6000,8605.296071,15315.596742,0.561865,16,minor,fill,1987-2016,drop,Transportation and Material Moving Occupations (major group)
+53-7000,145570.935211,269422.845740,0.540307,18,minor,fill,1987-2016,drop,Transportation and Material Moving Occupations (major group)

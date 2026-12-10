@@ -1,0 +1,9 @@
+improved/inputs/*.csv
+improved/inputs/*.xlsx
+improved/inputs/*.tsv
+__pycache__/
+tmp*/
+data/
+*.pdf
+*.zip
+*.dta

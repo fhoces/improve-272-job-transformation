@@ -1,0 +1,5 @@
+1304b86bc4b249fd2ace09117e936fb00b7c8a5ec669b709d19f5afe4516cec1  nat4d_2002_dl.csv
+424c4d203ffb7f46044336628e9e59e980873e34fcbb9c216d4e6ba095c05aff  BEA-BLS-industry-level-production-account-1987-1998.xlsx
+547b007b7566cba2ee4bf136c002f5d707b12a45ff512fc2bdf24d0e00798c59  BEA-BLS-industry-level-production-account-1998-2016.xlsx
+ae864ef28347b6c516284fdef4ff2c6deccc13ea0b3439b7be056de7c3a02692  automation_gpt4_human_labels.tsv
+1015eb1fb195ee8f26262606515c5080b33c7324ef3256ab16fc5df7b41b4f5e  BEA-BLS-industry-level-production-account-1987-2020.xlsx

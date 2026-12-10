@@ -1,0 +1,12 @@
+CODE TEST ON MADE-UP DATA, NOT A RESULT
+made-up economy: 4 tasks, 6 occupations, two A regimes, panel of 8000 workers x 6 years (3 before and 3 after the regime change)
+estimator: plain stochastic gradient ascent (method sgd), step 0.02, 4 batches per epoch, 300 epochs, n0 = 40 draws per worker, 3,000 population draws, seed 0
+start: nu 0.5, varsigma 0.5, sbar 0, L = 0.5 I, log P 0 (log P[0] fixed at 0 by the normalization)
+time 215 s
+mean log likelihood: at the made-up values -7.21942, at the estimate -7.21867
+likelihood path (epoch, mean log likelihood): 30 -7.22885; 60 -7.22391; 90 -7.22156; 120 -7.22041; 150 -7.21980; 180 -7.21960; 210 -7.21905; 240 -7.21889; 270 -7.21898; 300 -7.21867
+21 parameters: correlation of estimates with made-up values 0.9793; largest gap 0.3871 (sbar[0]); mean absolute gap 0.0548
+standard errors from the numerical Hessian at the estimate (simulation error ignored): largest |gap| 1.37 standard errors (L[2,1]); 0 of 21 beyond 2; eigenvalues of the negative Hessian from 3.76e-05 to 6.06e+01
+shock run on the estimate: workers 50000; stayers 49093; largest |dw - (noJT + JT)| over stayers 4.93e-16
+shock run on the made-up values: workers 50000; stayers 49126; largest |dw - (noJT + JT)| over stayers 5.55e-16
+temporary folder deleted: True

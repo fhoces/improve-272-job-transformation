@@ -1,0 +1,12 @@
+OES 2002: 45151 lines; 294 industries; a_mean not a number on 28 lines, of which h_mean*2080 used on 0; employment suppressed on 2443 lines
+OES 2002: 525 detailed-level lines end in 0; 0 share an industry with detailed codes under them and are dropped
+BEA-BLS BEA-BLS-industry-level-production-account-1987-2020.xlsx 1987-2020: 61 industries with a NAICS code; left out (government, no NAICS code): ['Federal', 'State and local']
+BEA-BLS BEA-BLS-industry-level-production-account-1987-2020.xlsx 1987-2018: 61 industries with a NAICS code; left out (government, no NAICS code): ['Federal', 'State and local']
+BEA-BLS BEA-BLS-industry-level-production-account-1987-1998.xlsx+BEA-BLS-industry-level-production-account-1998-2016.xlsx 1987-2016: 61 industries with a NAICS code; left out (government, no NAICS code): ['Federal', 'State and local']
+sectors 1987-2020: BEA-BLS ['11', '21', '22', '23', '31-33', '42', '44-45', '48-49', '51', '52', '53', '54', '55', '56', '61', '62', '71', '72', '81']; OES (no government) ['11', '21', '22', '23', '31-33', '42', '44-45', '48-49', '51', '52', '53', '54', '55', '56', '61', '62', '71', '72', '81']; in both 19
+sectors 1987-2018: BEA-BLS ['11', '21', '22', '23', '31-33', '42', '44-45', '48-49', '51', '52', '53', '54', '55', '56', '61', '62', '71', '72', '81']; OES (no government) ['11', '21', '22', '23', '31-33', '42', '44-45', '48-49', '51', '52', '53', '54', '55', '56', '61', '62', '71', '72', '81']; in both 19
+sectors 1987-2016: BEA-BLS ['11', '21', '22', '23', '31-33', '42', '44-45', '48-49', '51', '52', '53', '54', '55', '56', '61', '62', '71', '72', '81']; OES (no government) ['11', '21', '22', '23', '31-33', '42', '44-45', '48-49', '51', '52', '53', '54', '55', '56', '61', '62', '71', '72', '81']; in both 19
+major/drop: 96 lines without employment or usable wage left out (4100.4 billion dollars kept)
+major/fill: 96 suppressed lines given 4.3 billion dollars; parent remainders below zero set to zero: 12
+minor/drop: 2361 lines without employment or usable wage left out (3741.7 billion dollars kept)
+minor/fill: 2361 suppressed lines given 180.6 billion dollars; parent remainders below zero set to zero: 1
